@@ -18,10 +18,6 @@
 | Advance fee payment start date | 22-July-2022 |
 | Advance fee payment end date | 26-July-2022 |
 | Last date for balance fee | 8-August-2022 |
-
-
-| Item | Description |
-| --- | --- |
 | Name | K.Srisivan |
 | Date of birth | 21-11-2004 |
 | Application Form | 2022286707 |
