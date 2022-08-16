@@ -9,6 +9,32 @@
 | 13 - 09 - 2022 | English Proficiency Test |
 | 19 - 09 - 2022 | First Instructional Day |
 
+## Information
+
+| Item | Description |
+| --- | --- |
+| Fee Category | 5 |
+| Total Fees | 4,93,000 |
+| Advance fee payment start date | 22-July-2022 |
+| Advance fee payment end date | 26-July-2022 |
+| Last date for balance fee | 8-August-2022 |
+
+
+| Item | Description |
+| --- | --- |
+| Name | K.Srisivan |
+| Date of birth | 21-11-2004 |
+| Application Form | 2022286707 |
+| Fresher's Portal | [Fresher's Portal](https://admissions.vit.ac.in/freshersportal/login ) |
+| User name | srisivan.k@gmail.com |
+| Password | 3819439 |
+| Link | [VIT Link](https://viteee.vit.ac.in)|
+| Counselling Link | [Counselling Link[(https://vit.ac.in/ and https://admissionresults.vit.ac.in/viteee/)|
+| Exam Date | 30 June 2022 - 6 July 2022 |
+| Last Date for Application | 30 May 2022 |
+| Results | 8 July 2022 |
+
+
 
 ## Document Details
 
