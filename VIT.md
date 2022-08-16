@@ -22,6 +22,7 @@
 | Fee Category | 5 |
 | Total Fees | 4,93,000 |
 | Hostel Fees | 1,20,000 |
+| CS and BS Syllabus | [Syllabus](https://vit.ac.in/sites/default/files/scope/B.Tech_CSE_BS_2021_2022.pdf) |
 | Fresher's Portal | [Fresher's Portal](https://admissions.vit.ac.in/freshersportal/login ) |
 | Link | [VIT Link](https://viteee.vit.ac.in)|
 | Counselling Link | [Counselling Link[(https://vit.ac.in/ and https://admissionresults.vit.ac.in/viteee/)|
