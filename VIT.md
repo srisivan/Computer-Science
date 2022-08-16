@@ -21,6 +21,7 @@
 | Course | Computer Science and Business Systems |
 | Fee Category | 5 |
 | Total Fees | 4,93,000 |
+| Hostel Fees | 1,20,000 |
 | Fresher's Portal | [Fresher's Portal](https://admissions.vit.ac.in/freshersportal/login ) |
 | Link | [VIT Link](https://viteee.vit.ac.in)|
 | Counselling Link | [Counselling Link[(https://vit.ac.in/ and https://admissionresults.vit.ac.in/viteee/)|
