@@ -1,2 +1,4 @@
 # B.Tech
-A repository for the purpose of Bachelor of Technology.
+
+Bachelor of Technology repository. 
+Academic year 2022 - 2026.
