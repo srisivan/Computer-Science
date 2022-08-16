@@ -25,7 +25,7 @@
 | CS and BS Syllabus | [Syllabus](https://vit.ac.in/sites/default/files/scope/B.Tech_CSE_BS_2021_2022.pdf) |
 | Fresher's Portal | [Fresher's Portal](https://admissions.vit.ac.in/freshersportal/login ) |
 | Link | [VIT Link](https://viteee.vit.ac.in)|
-| Counselling Link | [Counselling Link[(https://vit.ac.in/ and https://admissionresults.vit.ac.in/viteee/)|
+| Counselling Link | [Counselling Link](https://vit.ac.in/ and https://admissionresults.vit.ac.in/viteee/)|
 | Exam Date | 30 June 2022 - 6 July 2022 |
 | Last Date for Application | 30 May 2022 |
 | Results | 8 July 2022 |
