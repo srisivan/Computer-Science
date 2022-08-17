@@ -34,7 +34,7 @@
 | Documents | Links | Remarks |
 | --- | --- | --- |
 | XII Marks Card | --- | To be Issued |
-| Study Certificate |---| --- |
+| Transfer Certificate |---| --- |
 | Any Age proof certificate | --- | --- |
 | Student Profile | [Student Profile](https://vtop.vit.ac.in/studentprofile/) | Signed by Student and Parents |
 | Affidavit by the Student | [Student Affidavit](https://vit.ac.in/files/admissions/Affidavit_Student.pdf) | Signed and Notarized |
