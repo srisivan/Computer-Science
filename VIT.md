@@ -45,3 +45,11 @@
 | Recent Passport Size Photos | --- | 2 Nos | Done |
 
 
+## Dashboard
+
+| Documents | Work | Status |
+| --- | --- | --- |
+| XII Marks Card | Xerox | Pending |
+| Student Profile | Printout & Sign | Pending |
+| Undertaking Form | Printout & Sign | Pending |
+
