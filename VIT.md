@@ -31,17 +31,17 @@
 
 ## Document Details
 
-| Documents | Links | Remarks |
-| --- | --- | --- |
-| XII Marks Card | --- | To be Issued |
-| Transfer Certificate |---| --- |
-| Any Age proof certificate | --- | --- |
-| Student Profile | [Student Profile](https://vtop.vit.ac.in/studentprofile/) | Signed by Student and Parents |
-| Affidavit by the Student | [Student Affidavit](https://vit.ac.in/files/admissions/Affidavit_Student.pdf) | Signed and Notarized |
-| Affidavit by the parent | [Parent Affidavit](https://vit.ac.in/files/admissions/Affidavit_Parent.pdf) | Signed and Notarized |
-| Hostel Affidavit | [Hostel Affidavit](https://vit.ac.in/campuslife/hostels) | Signed and Notarized |
-| Certificate of Physical Fitness | [Physical Fitness Certificate](https://vit.ac.in/files/admissions/PhysicalFitness_Certificate.pdf) | Certified by Authorized Physician |
-| Undertaking Form | [Form](https://vit.ac.in/sites/default/files/Undertaking.pdf) | Signed by Student and Parent |
-| Recent Passport Size Photos | --- | 2 Nos |
+| Documents | Links | Remarks | Status |
+| --- | --- | --- | --- |
+| XII Marks Card | --- | --- | Pending (Xerox) |
+| Transfer Certificate | --- | --- | Done |
+| Any Age proof certificate | --- | --- | Done |
+| Student Profile | [Student Profile](https://vtop.vit.ac.in/studentprofile/) | Signed by Student and Parents | Pending (Printout & Sign)|
+| Affidavit by the Student | [Student Affidavit](https://vit.ac.in/files/admissions/Affidavit_Student.pdf) | Signed and Notarized | Done |
+| Affidavit by the parent | [Parent Affidavit](https://vit.ac.in/files/admissions/Affidavit_Parent.pdf) | Signed and Notarized | Done |
+| Hostel Affidavit | [Hostel Affidavit](https://vit.ac.in/campuslife/hostels) | Signed and Notarized | Done |
+| Certificate of Physical Fitness | [Physical Fitness Certificate](https://vit.ac.in/files/admissions/PhysicalFitness_Certificate.pdf) | Certified by Authorized Physician | Done |
+| Undertaking Form | [Form](https://vit.ac.in/sites/default/files/Undertaking.pdf) | Signed by Student and Parent | Pending (Printout & Sign)|
+| Recent Passport Size Photos | --- | 2 Nos | Done |
 
 
