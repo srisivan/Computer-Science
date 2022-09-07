@@ -1,5 +1,14 @@
 # Vellore Institute of Technology
 
+## Key Information
+
+| Item | Description |
+| --- | --- |
+| Register Number | 22BBS0242 |
+| Application Number | 2022286707 |
+| Login ID | SKGSRISIVAN |
+| Password | 22BBS0242 |
+
 ## Schedule
 
 | Date | Agenda |
