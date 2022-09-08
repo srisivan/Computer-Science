@@ -1,5 +1,5 @@
 # Vellore Institute of Technology
-# Computer Science Engineering & Business Systems
+## Computer Science Engineering & Business Systems
 
 ## Key Information
 
@@ -11,6 +11,9 @@
 | Login ID | SKGSRISIVAN |
 | VIT Email | srisivan.k2022@vitstudent.ac.in |
 | VIT Email Password | Check in BitWarden |
+| Personal Email | srisivan.k@gmail.com |
+| Personal Phone Jio |  63631 75467 |
+| Personal Phone Airtel | 98801 66973  |
 | VTOP Password | 22BBS0242 |
 
 ## Schedule
