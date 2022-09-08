@@ -9,6 +9,7 @@
 | DOB | 21-November-2004 |
 | Personal Phone Jio |  63631 75467 |
 | Personal Phone Airtel | 98801 66973  |
+| Personal Email | srisivan.k@gmail.com |
 
 ## Academic Information
 
@@ -18,7 +19,6 @@
 | Application Number | 2022286707 |
 | VIT Email | srisivan.k2022@vitstudent.ac.in |
 | VIT Email Password | Check in BitWarden |
-| Personal Email | srisivan.k@gmail.com |
 | VTOP Portal Login | SKGSRISIVAN |
 | VTOP Portal Password | Check in BitWarden |
 
