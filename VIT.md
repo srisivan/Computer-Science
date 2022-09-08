@@ -67,12 +67,3 @@
 | Undertaking Form | [Form](https://vit.ac.in/sites/default/files/Undertaking.pdf) | Signed by Student and Parent | Done |
 | Recent Passport Size Photos | --- | 2 Nos | Done |
 
-
-## Dashboard
-
-| Documents | Work | Status |
-| --- | --- | --- |
-| XII Marks Card | Xerox | Pending |
-| Student Profile | Printout & Sign | Pending |
-| Undertaking Form | Printout & Sign | Pending |
-
