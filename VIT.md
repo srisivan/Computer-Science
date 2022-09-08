@@ -15,12 +15,21 @@
 
 | Item | Description |
 | --- | --- |
+| Application Number | 2022286707 |
+| Course | B.Tech Computer Science Engineering & Business Systems |
+| Campus | Vellore |
 | Register Number | 22BBS0242 |
 | Application Number | 2022286707 |
 | VIT Email | srisivan.k2022@vitstudent.ac.in |
 | VIT Email Password | Check in BitWarden |
 | VTOP Portal Login | SKGSRISIVAN |
 | VTOP Portal Password | Check in BitWarden |
+| Hostel Room number | 614 |
+| Mess | Vegetarian |
+| Block Name | Sardar Patel Block |
+| Bed Type | 4-Bed NAC Normal |
+| Caterer | PR3 Veg Mess (P-Block) |
+
 
 ## Schedule
 
