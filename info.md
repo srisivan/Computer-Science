@@ -29,6 +29,9 @@
 | Block Name | Sardar Patel Block |
 | Bed Type | 4-Bed NAC Normal |
 | Caterer | PR3 Veg Mess (P-Block) |
+| Proctor | Vishwa Bhandu Pathak |
+| Proctor phone | 7318049093 |
+| Proctor email | vishwa.bandhu@vit.ac.in |
 
 
 ## Schedule
