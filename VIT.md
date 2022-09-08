@@ -50,7 +50,7 @@
 | Affidavit by the parent | [Parent Affidavit](https://vit.ac.in/files/admissions/Affidavit_Parent.pdf) | Signed and Notarized | Done |
 | Hostel Affidavit | [Hostel Affidavit](https://vit.ac.in/campuslife/hostels) | Signed and Notarized | Done |
 | Certificate of Physical Fitness | [Physical Fitness Certificate](https://vit.ac.in/files/admissions/PhysicalFitness_Certificate.pdf) | Certified by Authorized Physician | Done |
-| Undertaking Form | [Form](https://vit.ac.in/sites/default/files/Undertaking.pdf) | Signed by Student and Parent | Pending (Printout & Sign)|
+| Undertaking Form | [Form](https://vit.ac.in/sites/default/files/Undertaking.pdf) | Signed by Student and Parent | Pending Sign|
 | Recent Passport Size Photos | --- | 2 Nos | Done |
 
 
