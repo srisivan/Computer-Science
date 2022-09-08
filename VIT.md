@@ -6,15 +6,17 @@
 | Item | Description |
 | --- | --- |
 | Name | K.Srisivan |
+| DOB | 21-November-2004 |
 | Register Number | 22BBS0242 |
 | Application Number | 2022286707 |
-| Login ID | SKGSRISIVAN |
 | VIT Email | srisivan.k2022@vitstudent.ac.in |
 | VIT Email Password | Check in BitWarden |
 | Personal Email | srisivan.k@gmail.com |
 | Personal Phone Jio |  63631 75467 |
 | Personal Phone Airtel | 98801 66973  |
 | VTOP Password | 22BBS0242 |
+| VTOP Portal Login | SKGSRISIVAN |
+| VTOP Portal Password | BK2QQ6QKFF |
 
 ## Schedule
 
