@@ -1,19 +1,24 @@
 # Vellore Institute of Technology
+# Computer Science Engineering & Business Systems
 
 ## Key Information
 
 | Item | Description |
 | --- | --- |
+| Name | K.Srisivan |
 | Register Number | 22BBS0242 |
 | Application Number | 2022286707 |
 | Login ID | SKGSRISIVAN |
-| Password | 22BBS0242 |
+| VIT Email | srisivan.k2022@vitstudent.ac.in |
+| VIT Email Password | Check in BitWarden |
+| VTOP Password | 22BBS0242 |
 
 ## Schedule
 
 | Date | Agenda |
 | --- | --- |
-| 11 - 09 - 2022 | Travel to Vellore |
+| 10 - 09 - 2022 | Travel to Vellore via Dhalapatti |
+| 11 - 09 - 2022 | Hostel admission |
 | 12 - 09 - 2022 | Induction Programme |
 | 13 - 09 - 2022 | English Proficiency Test |
 | 19 - 09 - 2022 | First Instructional Day |
