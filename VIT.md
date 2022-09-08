@@ -42,10 +42,10 @@
 
 | Documents | Links | Remarks | Status |
 | --- | --- | --- | --- |
-| XII Marks Card | --- | --- | Pending (Xerox) |
+| XII Marks Card | --- | --- | Done |
 | Transfer Certificate | --- | --- | Done |
 | Any Age proof certificate | --- | --- | Done |
-| Student Profile | [Student Profile](https://vtop.vit.ac.in/studentprofile/) | Signed by Student and Parents | Pending (Printout & Sign)|
+| Student Profile | [Student Profile](https://vtop.vit.ac.in/studentprofile/) | Signed by Student and Parents | Pending Sign|
 | Affidavit by the Student | [Student Affidavit](https://vit.ac.in/files/admissions/Affidavit_Student.pdf) | Signed and Notarized | Done |
 | Affidavit by the parent | [Parent Affidavit](https://vit.ac.in/files/admissions/Affidavit_Parent.pdf) | Signed and Notarized | Done |
 | Hostel Affidavit | [Hostel Affidavit](https://vit.ac.in/campuslife/hostels) | Signed and Notarized | Done |
