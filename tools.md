@@ -20,4 +20,4 @@ Essential tools and resources for software engineering.
 | [MIT Open Courseware](http://ocw.mit.edu/)| MIT open courseware | |
 | [Skiena's lectures on Algorithms](https://www3.cs.stonybrook.edu/~algorith/video-lectures/) | Lectures on Algorithsm | View and understand |
 | [What every computer science student should know](https://matt.might.net/articles/what-cs-majors-should-know/) | CS information | |
-| [Teach Yourself CS] (https://teachyourselfcs.com/)  CS Study Guide |
+| [Teach Yourself CS] (https://teachyourselfcs.com/) | CS Study Guide | Read |
