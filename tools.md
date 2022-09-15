@@ -21,3 +21,15 @@ Essential tools and resources for software engineering.
 | [Skiena's lectures on Algorithms](https://www3.cs.stonybrook.edu/~algorith/video-lectures/) | Lectures on Algorithsm | View and understand |
 | [What every computer science student should know](https://matt.might.net/articles/what-cs-majors-should-know/) | CS information | |
 | [Teach Yourself CS](https://teachyourselfcs.com/) | CS Study Guide | Read |
+| [Regular Expressions](https://regexone.com/) | RegEx Study Guide | Read and Practice |
+| [Project Euler](https://projecteuler.net/) | Algorithms and Programming | Try and learn |
+
+
+Essential Readings
+
+- Code Complete by Steve McConnel
+- The Practice of Programming by  Brian Kernighan and Rob Pike
+- The Pragmatic Programmer by Andy Hunt and Dave Thomas
+- [The Art of Unix Programming by Eric S Raymond](http://www.catb.org/esr/writings/taoup/html/)
+- 
+- 
