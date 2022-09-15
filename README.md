@@ -1,4 +1,4 @@
-# B.Tech
+# Computer Science
 
-Bachelor of Technology repository. 
+Computer Science repository. 
 Academic year 2022 - 2026.
