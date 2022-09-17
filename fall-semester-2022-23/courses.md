@@ -29,7 +29,7 @@
 ## Time Table
 
 | Day | Subject | Type | Time | Venue |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Monday | Environmental Science | Theory | 08:00 - 08:50 am | Pearl Research Block G21 ALL03 |
 | Monday | Programming in C | Theory | 09:00 - 09:50 am | Pearl Research Block G21 ALL03 | 
 | Monday | Discrete Mathematics | Theory | 10:00 - 10:50 am | Pearl Research Block G21  ALL03 |
