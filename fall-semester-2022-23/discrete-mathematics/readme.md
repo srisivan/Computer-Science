@@ -3,4 +3,6 @@
 
 ## Faculty: Murugan V
 
+### Credits: 3
+
 Prescribed Textbook: Discrete Mathematics & its applications by Kenneth S. Rosen.
