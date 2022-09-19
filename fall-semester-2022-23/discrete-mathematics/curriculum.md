@@ -25,9 +25,23 @@ only)
 
 
 ## Combinatories
-## Basic Graph Theory
-## Trees, Planer graph and colouring of a graph
 
+- Introduction to Basic Counting Principles, Formulae behind nPr , nCr - Balls and Pins problems 
+- Pigeon- Hole Principle 
+- Recurrence relations 
+- Generating Functions 
+- Introduction to Proof Techniques 
+- Mathematical Induction
+
+
+## Basic Graph Theory
+
+- Graphs and digraphs, complement, isomorphism, connectedness and reachability, adjacency matrix,
+- Eulerian paths and circuits in graphs and digraphs, Hamiltonian paths and circuits in graphs and tournaments
+
+
+## Trees, Planer graph and colouring of a graph
+- Trees; Planar graphs, Euler’s formula, dual of a planer graph, independence number and clique number, chromatic number, statement of Four-color theorem
 
 ## Logic
 - Propositional calculus 
