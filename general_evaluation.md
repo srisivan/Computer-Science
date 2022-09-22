@@ -9,8 +9,8 @@
 | CAT 2 | 50 | 15 |
 | FAT | 100 | 40 |
 
-Total Internal Assesment marks (Quiz, Digital Assignment, CAT): 60
-Total External marks (FAT): 40
+1. Total Internal Assesment marks (Quiz, Digital Assignment, CAT): 60
+2. Total External marks (FAT): 40
 
 
 ## Conclusion
