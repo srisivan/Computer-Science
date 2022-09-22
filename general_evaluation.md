@@ -1,4 +1,4 @@
-# Marks Evaluation Procedure
+# Academic Marks Evaluation Procedure
 
 | Item | Total Marks | Weightage |
 | --- | --- | --- |
@@ -16,3 +16,12 @@
 ## Conclusion
 1. Concentrate on Quizzes as much as CATs
 2. Finish and submit Digital Assignments on time.
+
+
+# Laboratory Marks Evaluation
+
+1. Number of experiments: 10
+2. Total marks: 10
+3. Weightage: 6
+4. Total internal marks: 60
+5. External marks (FAT): 40
