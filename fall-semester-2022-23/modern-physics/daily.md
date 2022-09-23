@@ -6,7 +6,10 @@
 * **_Specific heat capacity_**: Quantity of heat to be supplied to rise the temperature of body of unit mass by 1 degree celsius.
 * When **unit mass** is not specified, it is known as heat capacity.
 * Heat capacity & specific heat capacity are different for different bodies.
-* Introduced specific heat capacity for gas (at constant volume and constant pressure)
+* Introduced specific heat capacity for gas (at constant volume and constant pressure).
+* **Heat capacity at constant pressure (Cp)**: Quantity of heat to be supplied to rise the temperature of a gas of 1 mole volume s by 1 degree celsius, under constant pressure.
+* **Heat capacity at constant volume (Cv)**: Quantity of heat to be supplied to rise the temperature of a gas of 1 mole volume s by 1 degree celsius, under constant volume.
+* **Cp > Cv**
 * Introduced **Zeroth Law of Thermodynamics**.
 
 ## 22-9-22 (Lab)
