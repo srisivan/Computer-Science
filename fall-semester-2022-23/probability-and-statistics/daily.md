@@ -2,8 +2,8 @@
 
 ## 23-9-22
 * Introduced **addition theorem**.
-* **P(AUB) = P(A) + P(B) - P(AnB) **
-* **P(AUBUC) = P(A) + P(B) + P(C) - P(AnB) - P(BnC) - P(AnC) + P(AnBnC) **
+* **P(AUB) = P(A) + P(B) - P(AnB)**
+* **P(AUBUC) = P(A) + P(B) + P(C) - P(AnB) - P(BnC) - P(AnC) + P(AnBnC)**
 * Gave few problems based on it.
 
 ## 22-9-22
