@@ -8,6 +8,16 @@
 * How to declare and initialize the variables.
 * Introduced the different types of variables.
 
+| Byte 4 | Byte 3 | Byte 2 | Byte 1 |
+| ---- | ---- | ---- | ---- |
+| b31- b25 | b24-b16 | b15-b8 | b7-b0 |
+
+- Word - 4 bytes (b31-b0)
+- Short - 2 bytes (b15-b0)
+- Char - 1 byte (b7-b0)
+
+
+
 **Types of variables**:
 1. Local (The scope and visibility of this variable is limited only to the function in which it is defined)
 2. Global (The scope and visibility of this variable is throughout the program. Good design avoids the use of global variables, as it can be manipulated by other entities)
