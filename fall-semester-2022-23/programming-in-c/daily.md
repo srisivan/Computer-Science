@@ -1,5 +1,22 @@
 # Daily
 
+## 23-9-22
+* Introduced the concept of variables.
+* 8 bits = 1 byte.
+* What is _Fragmentation_?
+* Rules for naming the variables.
+* How to declare and initialize the variables.
+* Introduced the different types of variables.
+
+**Types of variables**:
+1. Local
+2. Global
+3. Static
+4. Automatic
+5. External
+6. Restrict
+
+
 ## 21-9-22
 * Introduced history of C
 * Introduced loader & linker, pre-processor.
