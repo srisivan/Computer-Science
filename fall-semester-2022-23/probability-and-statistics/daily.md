@@ -1,7 +1,14 @@
 # Daily
 
+## 23-9-22
+* Introduced **addition theorem**.
+* **P(AUB) = P(A) + P(B) - P(AnB) **
+* **P(AUBUC) = P(A) + P(B) + P(C) - P(AnB) - P(BnC) - P(AnC) + P(AnBnC) **
+* Gave few problems based on it.
+
 ## 22-9-22
-* 
+* Gave few questions to work on.
+* Really need to revise **permutations & combinations**.
 
 ## 20-9-22
 * Challenged our beliefs (square root of 4, tan inverse of pi/2, tan of pi/2, 1/infinity, etc)
