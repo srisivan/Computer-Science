@@ -9,11 +9,11 @@
 * Introduced the different types of variables.
 
 **Types of variables**:
-1. Local
-2. Global
-3. Static
-4. Automatic
-5. External
+1. Local (The scope and visibility of this variable is limited only to the function in which it is defined)
+2. Global (The scope and visibility of this variable is throughout the program. Good design avoids the use of global variables, as it can be manipulated by other entities)
+3. Static (Static keyword has three different usages, for variable it indicates that life of this variable is active even after the function execution ends)
+4. Automatic (Another name for local variables)
+5. External (External qualifier tells the compiler that variable is defined in another section/file)
 6. Restrict
 
 
