@@ -1,5 +1,30 @@
 # Daily
 
+## 23-9-22
+* Continued thermodynamics chapter
+* Introduced concept of heat capacity & specific heat capacity.
+* **_Specific heat capacity_**: Quantity of heat to be supplied to rise the temperature of body of unit mass by 1 degree celsius.
+* When **unit mass** is not specified, it is known as heat capacity.
+* Heat capacity & specific heat capacity are different for different bodies.
+* Introduced specific heat capacity for gas (at constant volume and constant pressure)
+* Introduced **Zeroth Law of Thermodynamics**.
+
+## 22-9-22 (Lab)
+* Segregated class into groups.
+* Assigned experiments to all groups.
+* My experiment: _Angle of minimum deviation of a Prism_
+
+**Steps of the experiment**
+1. Note down least count of the instrument (LSR/MSR)
+2. Caliberate the collimeter by focusing on a particular object.
+3. Point the telescope toward the Mercury vapor lamp.
+4. Adjust the telescopr so as to obtain a sharp line of ray.
+5. Caliberate the ray as required with the help of the axis. This is known as direct ray.
+6. Note the MSR and VSR readings (two readings) for the direct ray.
+7. Obtain the total readings.
+8. The difference of the two total readings must be approximately 180.
+9. Further to be explained next week.
+
 ## 21-9-22
 1. Started topic of Thermodynamics (Module 1)
 2. Important terminology (Temperature, internal & external energy, Entropy, system surroundings, etc.)
