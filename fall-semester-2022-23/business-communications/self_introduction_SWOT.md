@@ -49,7 +49,7 @@ of missing rich opportunities that come my way. I'm also a bit of an introvert, 
 and this can be disorienting at times of distress for myself.
 
 I am hoping that my weakness will get addressed here at VIT! 
-I will rectify these weakness and buildup on my strengths in the coming years. 
+I will rectify these and buildup on my strengths in the coming years. 
 
 
 
