@@ -1,4 +1,4 @@
-# 20-9-22
+# 20-9-22 (Lab)
 # Self introduction using SWOT analysis.
 
 * Oral presentation
