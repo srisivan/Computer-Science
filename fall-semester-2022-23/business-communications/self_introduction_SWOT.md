@@ -51,7 +51,7 @@ and this can be disorienting at times of distress for myself.
 I am hoping that my weakness will get addressed here at VIT! 
 I will rectify these and buildup on my strengths in the coming years. 
 
-
+Finally, I am eager to know about my fellow students. Hope I add more entries in my address book! 
 
 
 Thank you.
