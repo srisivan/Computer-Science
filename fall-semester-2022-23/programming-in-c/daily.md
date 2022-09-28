@@ -1,5 +1,18 @@
 # Daily
 
+## 28-9-22
+* Introduced data types
+* 
+
+## 27-9-22
+* Types of local variables (auto, static, register)
+* Types of global variables (extern)
+* Type qualifiers (const, volatile, restrict)
+
+## 26-9-22
+* Introduced Global variables (if not initialized, default value will be zero)
+* Demonstrated local and global variables with program.
+
 ## 23-9-22
 * Introduced the concept of variables.
 * 8 bits = 1 byte.
