@@ -1,5 +1,20 @@
 # Daily
 
+## 28-9-22
+* Introduced state functions (pressure and volume)
+* Work done in Isothermal Process
+* Work done in Adiabatic Process
+
+## 27-9-22
+* Introduced First Law in different processes (Isothermal, Isochoric, Isobaric and adiabatic)
+* Introduced P-V Diagram (Isothermal expansion & cyclic process). Work done can be measured by P-V Diagram.
+* **Second Law of Thermodynamics**
+1. No engine will give 100% efficiency
+2. **Entropy** of the universe will always increase.
+
+* **Entropy**: Measure of _disorder_ present in a system.
+* Recommended book: **_Heat and Thermodynamics_** by **D.S.Mathu**.
+
 ## 23-9-22
 * Continued thermodynamics chapter
 * Introduced concept of heat capacity & specific heat capacity.
@@ -11,6 +26,10 @@
 * **Heat capacity at constant volume (Cv)**: Quantity of heat to be supplied to rise the temperature of a gas of 1 mole volume s by 1 degree celsius, under constant volume.
 * **Cp > Cv**
 * Introduced **Zeroth Law of Thermodynamics**.
+* Introduced Thermodynamic Laws.
+* **Zeroth Law**: _If two systems are each in thermal equilibrium with a third system, then they are in thermal equilibrium with each other._
+* **First Law**: _When energy passes into or out of the system (as work, heat or matter) the internal energy changes in accordance with the law of **conservation of energy**_.
+* Mathematical form of First Law: **dU = Q + W** where _du_ denotes change in internal energy, _Q_ denotes the heat transfer and _W_ denotes work done.
 
 ## 22-9-22 (Lab)
 * Segregated class into groups.
