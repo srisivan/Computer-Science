@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-// Program to print the 'orbits' or paths of numbers in Collatz conjecture, and the number of steps taken to get to 1.
+// Program to print the 'orbits' or paths of numbers in Collatz conjecture, and the number of steps taken to get to 1 (within a range)
 
 // 3n + 1 function
 int fn(int n)
