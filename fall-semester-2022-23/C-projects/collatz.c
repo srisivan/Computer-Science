@@ -39,8 +39,15 @@ int orbits(int n)
 
 int main()
 {
-
-        for (int i = 2; i < 5; i++)
+        int start, end = 0;
+        
+        printf("Enter the starting point: \n");
+        scanf("%d", &start);
+        
+        printf("Enter the terminal point: \n");
+        scanf("%d", &end);
+        
+        for (int i = start; i < end; i++)
         {
                 printf("%d -> ", i);
                 orbits(i);
