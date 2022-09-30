@@ -1,5 +1,9 @@
 # Daily
 
+## 29-9-22 (Lab)
+* Worked on spectrometer to find the refractive index and angle of minimum deviation of a prism.
+* Read more about spectrometer & its working.
+
 ## 28-9-22
 * Introduced state functions (pressure and volume)
 * Work done in Isothermal Process
