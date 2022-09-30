@@ -2,7 +2,23 @@
 
 ## 28-9-22
 * Introduced data types
-* 
+
+1. Primitive
+- Integer
+- Character
+- Float
+- Void
+
+2. Derived
+- Arrays
+- Strings
+- Pointer
+
+3. User-defined
+- Strucutre
+- Union
+- Type def
+- Enumeration
 
 ## 27-9-22
 * Types of local variables (auto, static, register)
