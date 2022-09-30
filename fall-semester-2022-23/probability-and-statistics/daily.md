@@ -1,5 +1,13 @@
 # Daily
 
+## 27-9-22
+* Introduced **Conditional Probability**.
+* Introduced **Multiplication Theorem of Probability**.
+* **P(AnB) = P(B) P(A|B)**
+
+## 25-9-22
+* Read Permutations and Combinations (self-learning)
+
 ## 23-9-22
 * Introduced **addition theorem**.
 * **P(AUB) = P(A) + P(B) - P(AnB)** (How to prove this?)
