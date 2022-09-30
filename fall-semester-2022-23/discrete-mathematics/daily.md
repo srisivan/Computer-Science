@@ -1,5 +1,21 @@
 # Daily
 
+## 29-9-22
+* Discussed different types of functions
+
+1. Power function
+2. Exponential function
+3. Logarithmic function
+4. Reminder function
+5. Sequential function
+6. Recursive function
+
+## 26-9-22
+* Discussed oral problems regarding types of relations
+* Discussed the concept of functions.
+* Discussed composition of functions
+* Discussed one-one & onto functions
+
 ## 23-9-22
 * Introduced the concept of **Partitions** in sets.
 
