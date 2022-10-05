@@ -1,5 +1,29 @@
 # Daily
 
+## 05-10-22
+* Introduced **Entropy**: _Measure of disorder within a system._
+* Introduced **microstates** (Should research)
+* **Entropy (S) = K * ln(omega)** (For microscopic systems)
+* **k**: Boltzmann Constant
+* **Omega**: No of microstates in a system.
+* **Low energy => Less no of microstates => Less entropy**
+* **S = dQ/T** (For macroscopic systems)
+* Introduced reversible and irreversible processes.
+* Introduced **Heat Engine** and its components.
+* **Heat Engine**: Any device which converts heat into work.
+* **Components**:
+
+1. **Source**: Maintained at temperature T1. Energy suppiled to machine from source.
+2. **Sink**: Maintained at temperature T2. Energy drained by machine into sink.
+3. **Working Substance**: Work done on substance (gas) by machine.
+
+* Examples: 
+1. Steam Engine
+2. Internal Combustion Engine
+3. Gas Turbines
+
+* **No machine can attain 100% efficiency.**
+
 ## 29-9-22 (Lab)
 * Worked on spectrometer to find the refractive index and angle of minimum deviation of a prism.
 * Read more about spectrometer & its working.
