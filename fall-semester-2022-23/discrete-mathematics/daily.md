@@ -1,5 +1,8 @@
 # Daily
 
+## 03-10-22
+* Discussed different problem variations on topics hitherto learned (types of relations, functions, partitions, etc)
+
 ## 29-9-22
 * Discussed different types of functions
 
