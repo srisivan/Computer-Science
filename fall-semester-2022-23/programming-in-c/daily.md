@@ -1,5 +1,30 @@
 # Daily
 
+## 05-10-22
+* Introduced floating-point constants
+* Character constants
+* Escape sequences
+* String constants.
+
+## 03-10-22
+* Introduced **float** datatype.
+* Introduced **constants**:
+
+1. Integer constants
+2. Character constants
+3. Floating point constants
+4. String constant
+5. Enumeration constants
+
+* Introduced integer & floating-point constants.
+* Introduced number systems:
+
+1. Decimal (base 10)
+2. Octal (base 8)
+3. Hexadecimal (base 16)
+
+* Introduced **signed and un-signed** data types.
+
 ## 28-9-22
 * Introduced data types
 
