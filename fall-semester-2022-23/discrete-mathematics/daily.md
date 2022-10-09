@@ -1,5 +1,11 @@
 # Daily
 
+## 07-10-22
+* Discussed problems on union, intersection of sets.
+
+## 06-10-22
+* Discussed problems based on equivalence classes & functions.
+
 ## 03-10-22
 * Discussed different problem variations on topics hitherto learned (types of relations, functions, partitions, etc)
 
