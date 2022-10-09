@@ -1,5 +1,15 @@
 # Daily
 
+## 06-10-22
+* Problems on independent events
+* Introduced **Law of Total Probability**
+* Problems on Law of Total Probability
+* Introduced **Bayes Theorem**
+
+## 27-10-22 to 06-10-22
+* Introduced **Independent Events**
+* **P(AnB) = P(A) * P(B)**
+
 ## 27-9-22
 * Introduced **Conditional Probability**.
 * Introduced **Multiplication Theorem of Probability**.
