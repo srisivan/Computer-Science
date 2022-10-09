@@ -5,7 +5,8 @@
 * Introduced **Law of Total Probability**
 * Problems on Law of Total Probability
 * Introduced **Bayes Theorem**
-
+* Problems on Bayes Theorem.
+* 
 ## 27-10-22 to 06-10-22
 * Introduced **Independent Events**
 * **P(AnB) = P(A) * P(B)**
