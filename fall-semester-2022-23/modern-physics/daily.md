@@ -1,5 +1,18 @@
 # Daily
 
+## 08-10-22
+* Derived eqn for **Efficiency** for a Carnot Engine. 
+* Efficiency: (T1 - T2)/T1.
+* Did some numericals based off of First Law of Thermodynamics.
+
+## 07-10-22
+* Introduced **Carnot's Engine** - Components, processes, work done.
+* Processes:
+1. Isothermal Expansion
+2. Adiabatic Expansion
+3. Isothermal Compression
+4. Adiabatic Compression
+
 ## 05-10-22
 * Introduced **Entropy**: _Measure of disorder within a system._
 * Introduced **microstates** (Should research)
