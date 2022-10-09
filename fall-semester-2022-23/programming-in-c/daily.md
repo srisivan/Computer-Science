@@ -1,7 +1,18 @@
 # Daily
 
+## 08-10-22
+* Gave Problems to code:
+
+1. Write a program to include all escape sequences in C.
+2. Write a program to find out whether your computer supports Little or Big Endian.
+3. Use sizeof() function on all data types to find exact memory allocated for your system.
+
+## 07-10-22
+* Introduced escape sequences in detail.
+* Introduced **Little Endian & Big Endian**. (should research)
+
 ## 05-10-22
-* Introduced floating-point constants
+* Introduced floating-point constants (double-precision, single-precision?)
 * Character constants
 * Escape sequences
 * String constants.
