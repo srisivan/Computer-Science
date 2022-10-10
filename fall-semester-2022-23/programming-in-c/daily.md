@@ -1,5 +1,15 @@
 # Daily
 
+## 10-10-22
+* Should run tests on escape sequences in code.
+* Introduced operators (unary, binary, ternary) {Should look into a > b ? a : b}
+* Arithmetic operators
+* Logical operators
+* Relational Operators
+* Bitwise operators
+* Assigment operators
+* Gave a small demo on modular arithmetic.
+
 ## 08-10-22
 * Gave Problems to code:
 
