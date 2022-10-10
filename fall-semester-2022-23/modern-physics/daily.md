@@ -1,5 +1,14 @@
 # Daily
 
+## 10-10-22
+* Conducted a class test of 25 marks, consisting of four questions. 
+* Have to read up on:
+
+1. Limitations of First Law.
+2. Work done in an Adiabatic Process.
+3. Efficiency in Reversible Carnot's Engine.
+4. Why gases have two heat capacities.
+
 ## 08-10-22
 * Derived eqn for **Efficiency** for a Carnot Engine. 
 * Efficiency: (T1 - T2)/T1.
