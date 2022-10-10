@@ -1,5 +1,20 @@
 # Daily
 
+## 10-10-22
+* Started Module 2: Graph Theory.
+* Introduced concept of **n-array operation** and **binary functions**. 
+* **f(x,y) = x * y, where * is notation for binary function.**
+* Introduced the concepts of **semi-groups** (**monoids**), **groups**, **rings** & **fields**.
+* **Semi-groups**: (Set, Binary function defined on set {f}) => semigroups.
+* **Groups/rings**: (Set, Binary function 1 {f1}, {f2})
+* Binary functions must have the following properties:
+
+1. **Closure Property**: For all x,y in Set (say, A), f(x,y) = x * y = z must belong to A.
+2. **Associative Property**: For all a,b,c in A, a * (b * c) = (a * b) * c
+3. **Identity Property**: For all a in A, a * e = a => e * a = a, e belongs to A. e is known as identity element.
+4. **Commutative Property**: For all a,b in A, a * b = b * a
+5. **Inverse**: For all a in A, a * a_inv = e => a_inv * a = e. Here, a_inv is known as inverse of a, belongs to A.
+
 ## 07-10-22
 * Discussed problems on union, intersection of sets.
 
