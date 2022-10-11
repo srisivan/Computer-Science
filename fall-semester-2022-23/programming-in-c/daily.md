@@ -1,5 +1,11 @@
 # Daily
 
+## 11-10-22
+* Ran programs on operators in lab.
+* Should further look into pre- and post- **increment** and **decrement** operators.
+* Ambiguous syntax: b++++a; b+++a;
+* To print out "%" in printf, type in "%%".
+
 ## 10-10-22
 * Should run tests on escape sequences in code.
 * Introduced operators (unary, binary, ternary) {Should look into a > b ? a : b}
