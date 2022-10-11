@@ -1,5 +1,13 @@
 # Daily
 
+## 11-10-22
+* Introduced **Random Variable**: A function which assigns a real number X(s) to every element s belongs to S, where S is the sample space corresponding to a random event E.
+* Types: **Discrete Random Variable, Continuous Random Variable**.
+* Introduced **Probability Mass Function.**
+* **Probability Distribution Function**
+* **Distributive function/Cumulative Distribution Function**.
+* Should Revise.
+
 ## 06-10-22
 * Problems on independent events
 * Introduced **Law of Total Probability**
