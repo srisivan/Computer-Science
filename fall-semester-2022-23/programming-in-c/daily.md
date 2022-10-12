@@ -1,5 +1,25 @@
 # Daily
 
+## 12-10-22
+* (a < b) && printf("Hi!"); => returns TRUE 1.
+* Introduced **Bitwise Operators**:
+* **Types**:
+1. Exclusive Or (^)
+2. Bitwise And (&)
+3. Left shift (<<)
+4. Right shift (>>)
+5. Or (|)
+6. Complement (~)
+
+* Introduced precedency of operators.
+* Associativity of operators.
+
+* How to use bitwise operators?
+1. Convert decimal value to binary
+2. Use Bitwise Operators on the binary values.
+3. Convert resultant binary value into decimal value.
+
+
 ## 11-10-22
 * Ran programs on operators in lab.
 * Should further look into pre- and post- **increment** and **decrement** operators.
