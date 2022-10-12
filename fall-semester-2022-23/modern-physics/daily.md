@@ -1,5 +1,18 @@
 # Daily
 
+## 12-10-22
+* Started Module 2: Oscillations
+* Introduced periodic & Simple harmonic motion.
+* Restoring force.
+* Introduced terms:
+
+1. Frequency: No. of vibrations per second.
+2. Period: Time taken to complete one complete oscillation.
+3. Wavelength: Distance between two points wherein particles are in the same state of vibration.
+4. Phase
+5. Phase difference.
+
+
 ## 10-10-22
 * Conducted a class test of 25 marks, consisting of four questions. 
 * Have to read up on:
