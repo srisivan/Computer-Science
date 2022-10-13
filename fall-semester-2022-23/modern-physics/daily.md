@@ -1,5 +1,10 @@
 # Daily
 
+## 13-10-22 (Lab)
+* Sonometer Experiment.
+* Results along with record to be submitted on Monday.
+
+
 ## 12-10-22
 * Started Module 2: Oscillations
 * Introduced periodic & Simple harmonic motion.
