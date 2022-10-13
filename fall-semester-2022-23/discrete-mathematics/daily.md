@@ -1,5 +1,11 @@
 # Daily
 
+## 13-10-22
+* Introduced **Cancellation** and **Distribution Property**.
+* **Cancellation Property**: **a * b = b * c** => **a = c**. Provided **b inverse exists**.
+* **Distribution Property**: **(a * b) + c = (a + c) * (b + c)**.
+* Illustrated some examples including arithmetic systems, and their properties.
+
 ## 10-10-22
 * Started Module 2: Graph Theory.
 * Introduced concept of **n-array operation** and **binary functions**. 
