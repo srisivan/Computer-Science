@@ -1,5 +1,11 @@
 # Daily
 
+## 13-10-22
+* Solved problems on **Probability Distribution** & **Distribution Function**.
+* Make Probability Distribution Table for sample.
+* Derive Distribution Function.
+
+
 ## 11-10-22
 * Introduced **Random Variable**: A function which assigns a real number X(s) to every element s belongs to S, where S is the sample space corresponding to a random event E.
 * Types: **Discrete Random Variable, Continuous Random Variable**.
