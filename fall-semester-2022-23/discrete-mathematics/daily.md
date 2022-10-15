@@ -1,5 +1,10 @@
 # Daily
 
+## 14-10-22
+* Introduced functions defined from one algebraic system to another.
+* Introduced **Homo-morphism** and **Iso-morphism**.
+* Illustrated examples.
+
 ## 13-10-22
 * Introduced **Cancellation** and **Distribution Property**.
 * **Cancellation Property**: **a * b = b * c** => **a = c**. Provided **b inverse exists**.
