@@ -1,5 +1,11 @@
 # Daily
 
+## 14-10-22
+* Introduced **Probability Density Function** for Continuous Variables.
+* Theorems in Probability Density Function.
+* Solved problems regarding the concept taught.
+
+
 ## 13-10-22
 * Solved problems on **Probability Distribution** & **Distribution Function**.
 * Make Probability Distribution Table for sample.
