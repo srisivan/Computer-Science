@@ -1,5 +1,12 @@
 # Daily
 
+## 14-10-22
+* Revised concepts of 1st Module:
+1. Carnot's Cycle.
+2. Specific Heats of Gas
+3. Reversible and Irreversible process.
+4. First Law
+
 ## 13-10-22 (Lab)
 * Sonometer Experiment.
 * Results along with record to be submitted on Monday.
