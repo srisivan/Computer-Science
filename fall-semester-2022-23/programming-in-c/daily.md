@@ -1,5 +1,13 @@
 # Daily
 
+## 14-10-22
+* Introduced **Hungarian Notation**.
+* Composed of: **Type**, **Qualifier**.
+* Eg: int nReg; char cFirstName;
+* **November Last Week**: Quiz 1 - Module 1, 2, 3.
+* **January**: Quiz 2.
+* **CAT 1**: 3 Modules.
+
 ## 12-10-22
 * (a < b) && printf("Hi!"); => returns TRUE 1.
 * Introduced **Bitwise Operators**:
