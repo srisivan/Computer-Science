@@ -1,5 +1,10 @@
 # Daily
 
+## 17-10-22
+* Faculty was absent; substitute teacher was sent.
+* Revised concepts of arithmetic systems and graphs.
+* Discussed about John Nash and Fields Medal.
+
 ## 14-10-22
 * Introduced functions defined from one algebraic system to another.
 * Introduced **Homo-morphism** and **Iso-morphism**.
