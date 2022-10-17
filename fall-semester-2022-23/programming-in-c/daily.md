@@ -1,5 +1,19 @@
 # Daily
 
+## 17-10-22
+* Started **Module 3** - Control Flow and Looping.
+* Introduced concepts of:
+
+1. if
+2. if-else
+3. if-else-if
+4. Nested-if
+5. Switch
+6. Continue
+7. Break
+
+* Gave a problen: Determine whether a student is of Business Systems given their register number.
+
 ## 14-10-22
 * Introduced **Hungarian Notation**.
 * Composed of: **Type**, **Qualifier**.
