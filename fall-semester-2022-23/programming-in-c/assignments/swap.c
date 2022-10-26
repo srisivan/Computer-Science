@@ -1,11 +1,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int swap(int a, int b)
+int swap(int *a, int *b)
 { 
-  a = a + b;
-  b = a - b;
-  a = a - b;
+  *a = *a + *b;
+  *b = *a - *b;
+  *a = *a - *b;
 
   return 0;
 }
@@ -18,7 +18,7 @@ int main(int argc, char *argv[])
   printf("\nBefore swapping: \n");
   printf("a: %d\nb: %d\n", a, b);
   
-  swap(a,b);
+  swap(&a,&b);
   
   printf("\nAfter swapping: \n");
   printf("a: %d\nb: %d\n", a, b);
