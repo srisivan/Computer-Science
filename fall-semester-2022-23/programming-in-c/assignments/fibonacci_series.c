@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// Function to print Fibonacci series upto certain range.
+// Function to print Fibonacci series until a term exceeds given value.
 int fibonacci(int range)
 {
         
