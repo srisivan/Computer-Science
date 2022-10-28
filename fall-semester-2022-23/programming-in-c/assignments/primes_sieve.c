@@ -6,34 +6,6 @@
 
 // program to list out primes until a range using SIEVE OF ERATOSTHENES
 
-
-// function to check if a number is prime or not
-int is_prime(int n)
-{
-        int flag = 0;
-
-        if ((n == 0) || (n == 1))
-                return 0;
-
-        for (int i = 2; i <= (n/2); i++)
-        {
-                if ((n % i) == 0)
-                {
-                        flag = 1;
-                        break;
-                }
-        }
-
-        if (flag == 0)
-                return 1;
-        else
-                return 0;
-
-        return 0;
-}
-
-
-
 int main(int argc, char *argv[])
 {
         int lim = atoi(argv[1]);  // range
