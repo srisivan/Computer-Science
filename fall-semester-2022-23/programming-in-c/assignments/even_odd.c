@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// program to segregate even and odd numbers within a given range
+// program to segregate even and odd numbers within a given range (using while)
 
 int main(int argc, char *argv[])
 {
