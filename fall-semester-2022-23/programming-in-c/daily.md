@@ -1,5 +1,11 @@
 # Daily
 
+## 14-11-22
+* Started **Arrays**
+* **Arrays**: A collection of similar records stored sequentially in memory locations.
+* Taught syntax of arrays.
+* Illustrated examples of array declaring and initializing elements in an array. Should investigate.
+
 ## 17-10-22
 * Started **Module 3** - Control Flow and Looping.
 * Introduced concepts of:
