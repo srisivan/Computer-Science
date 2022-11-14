@@ -1,5 +1,12 @@
 # Daily
 
+## 14-11-22
+* Discussed CAT-1 question paper.
+* Proved **Lagrange's Theorem**.
+* **Lagrange's Theorem**: If (G, * ) is any finite group whose order O(G) = n, and (H, * ) is any subgroup in (G, * ) such that Order of H, O(H) = m, then Lagrange's theorem states that m divides n.
+* n = k * m
+* Theorem to be proved by using two Lemmas, and defining an equivalence relation on (G, * ).
+
 ## 17-10-22
 * Faculty was absent; substitute teacher was sent.
 * Revised concepts of arithmetic systems and graphs.
