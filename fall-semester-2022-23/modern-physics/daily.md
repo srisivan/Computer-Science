@@ -1,5 +1,21 @@
 # Daily
 
+## 15-11-22
+* Introduced topics of Module 3: **Elements of Wave Optics: Wave Interference**.
+* Introduced:
+1. **Superposition**
+2. **Interference**
+3. Types of Interferences: **Constructive** and **Destructive**
+4. **Phase** and **Path Difference**.
+
+* **Constructive Interference:**
+- **Path Difference**: n * lamda
+
+* **Destructive Interference:**
+- **Path Difference**: (2n + 1) * (lamda/2)
+
+* **lamda**: wavelength.
+
 ## 14-10-22
 * Revised concepts of 1st Module:
 1. Carnot's Cycle.
