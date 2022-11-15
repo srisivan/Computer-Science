@@ -1,5 +1,9 @@
 # Daily
 
+## 15-11-22
+* Introduced **Binomial Distribution** for Probability Mass Function.
+* It is a way to find the probability of a given number of **successes** in a repeated experiment.
+
 ## 14-10-22
 * Introduced **Probability Density Function** for Continuous Variables.
 * Theorems in Probability Density Function.
