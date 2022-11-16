@@ -1,5 +1,10 @@
 # Daily
 
+## 16-11-22
+* Discussed some programs regarding 1D Arrays.
+* **Insertion, Deletion, Adding elements of the array, etc.**
+* Introduced **2D Arrays** and **Memory representation of 2D Arrays**. 
+
 ## 14-11-22
 * Started **Arrays**
 * **Arrays**: A collection of similar records stored sequentially in memory locations.
