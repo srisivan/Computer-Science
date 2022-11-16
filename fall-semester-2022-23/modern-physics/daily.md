@@ -1,5 +1,17 @@
 # Daily
 
+## 16-11-22
+* Introduced Syllabus.
+* Introduced and explained **Young's Double Slit Experiment**.
+* Components of Double slit experiment: **path difference**, etc.
+* Types of interference:
+- **Constructive Interference**: **path differece = m * (wavelength)**, where m = 0, 1, 2, 3 ...
+- **Destructive Interference**: **path difference = (m + 1/2) * (wavelength)**, m = 0, 1, 2, 3 ...
+
+* Derived:
+1. **Position of Fringes**
+2. **Intensity Distribution**
+
 ## 15-11-22
 * Introduced topics of Module 3: **Elements of Wave Optics: Wave Interference**.
 * Introduced:
