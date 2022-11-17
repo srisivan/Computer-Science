@@ -1,5 +1,8 @@
 # Daily
 
+## 17-11-22 (Lab)
+* Entered practical marks into system.
+
 ## 16-11-22
 * Introduced Syllabus.
 * Introduced and explained **Young's Double Slit Experiment**.
