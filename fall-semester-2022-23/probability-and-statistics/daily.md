@@ -1,5 +1,9 @@
 # Daily
 
+## 17-11-22
+* Discussed Problems based on **Binomial Distribution**.
+* Problems based on fitting Binomial Distribution.
+
 ## 15-11-22
 * Introduced **Binomial Distribution** for Probability Mass Function.
 * It is a way to find the probability of a given number of **successes** in a repeated experiment.
