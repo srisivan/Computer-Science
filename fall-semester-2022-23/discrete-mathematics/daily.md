@@ -1,5 +1,17 @@
 # Daily
 
+## 17-11-22
+* Started **Module 3: Principle of Counting, or Combinatorics.**
+* **Principle of Counting**:
+1. **Sum Rule**
+2. **Product Rule**
+
+* Problems based on Principle of counting.
+* Introduced **Pigeonhole Principle**.
+* **If _n_ pigeons were distributed over _r_ pigeonholes, at least one pigeonhole has at least two pigeons.**
+* **No of pigeons in any holes = (n/r)**
+* Problems based on the **Pigeonhole Principle**.
+
 ## 14-11-22
 * Discussed CAT-1 question paper.
 * Proved **Lagrange's Theorem**.
