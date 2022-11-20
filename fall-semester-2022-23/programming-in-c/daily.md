@@ -1,5 +1,10 @@
 # Daily
 
+## 18-11-22
+* Discussed some operations on 2D arrays.
+* Reversing order, adding elements, etc.
+* Discussed adding two matrices together, and multiplication of matrices.
+
 ## 16-11-22
 * Discussed some programs regarding 1D Arrays.
 * **Insertion, Deletion, Adding elements of the array, etc.**
