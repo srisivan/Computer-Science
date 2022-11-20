@@ -1,5 +1,11 @@
 # Daily
 
+## 18-11-22
+* Discussed **Mean and Variance of Binomial Distribution**.
+* **Mean of Binomial Distribution: np**
+* **Variance: npq**
+* Solved problems on mean and variance of binomial distribution.
+
 ## 17-11-22
 * Discussed Problems based on **Binomial Distribution**.
 * Problems based on fitting Binomial Distribution.
