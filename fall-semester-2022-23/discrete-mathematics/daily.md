@@ -1,5 +1,13 @@
 # Daily
 
+## 18-11-22
+* Introduced **Permutations and Combinations**.
+* **Permutations**: Used when _r_ objects have to be arranged from _n_ objects. 
+* **nPr = n!/(n-r)!**
+* **Combinations**: Used when _r_ objects have to be selected from _n_ objects.
+* **nCr = n!/r!(n-r)! = nPr/r!
+* Solved some problems using Permutations and Combinations.
+
 ## 17-11-22
 * Started **Module 3: Principle of Counting, or Combinatorics.**
 * **Principle of Counting**:
