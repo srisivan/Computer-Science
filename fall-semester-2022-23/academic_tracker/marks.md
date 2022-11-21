@@ -6,6 +6,6 @@
 | Modern Physics |  |  |  |  |  |  | |
 | Probability and Statistics |  |  |  |  |  |  | |
 | Discrete Mathematics | 35 (10.5) |  | 10 |  |  |  | 20.5 |
-| Business Communication | 37 (11.1) |  |  | 8 |  |  | 19.1 |
+| Business Communication | 37 (11.1) |  |  | 8.5 |  |  | 19.6 |
 | Environmental Science | 36 (10.8) |  |  | 7 |  |  | 17.8 |
 
