@@ -1,5 +1,8 @@
 # Daily
 
+## 21-11-22
+* Discussed the ways of distributing various items into various places.
+
 ## 18-11-22
 * Introduced **Permutations and Combinations**.
 * **Permutations**: Used when _r_ objects have to be arranged from _n_ objects. 
