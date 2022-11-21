@@ -1,5 +1,17 @@
 # Daily
 
+## 21-11-22
+* Introduced concept of **Strings**.
+* **Strings**: **Character arrays**.
+* Some in-built functions for input and output:
+1. gets(variable);
+2. fgets(variable);
+3. puts(variable);
+4. fputs(variable);
+
+* Write a program to find the **length of an array** without using <string.h>
+* Program to **concatanate a string**.
+
 ## 18-11-22
 * Discussed some operations on 2D arrays.
 * Reversing order, adding elements, etc.
