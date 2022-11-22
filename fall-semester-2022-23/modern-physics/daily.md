@@ -1,5 +1,8 @@
 # Daily
 
+## 22-11-22
+* Attended Quiz 1.
+
 ## 17-11-22 (Lab)
 * Entered practical marks into system.
 
