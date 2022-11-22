@@ -1,5 +1,10 @@
 # Daily
 
+## 22-11-22
+* Introduced **Poisson Distribution** 
+* Problems on Poisson Distribution.
+* Mean and Variance of Poisson Distribution.
+
 ## 18-11-22
 * Discussed **Mean and Variance of Binomial Distribution**.
 * **Mean of Binomial Distribution: np**
