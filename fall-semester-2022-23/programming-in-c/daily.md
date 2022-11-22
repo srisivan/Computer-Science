@@ -1,5 +1,8 @@
 # Daily
 
+## 22-11-22
+* Did Assessment in Computer Lab.
+
 ## 21-11-22
 * Introduced concept of **Strings**.
 * **Strings**: **Character arrays**.
