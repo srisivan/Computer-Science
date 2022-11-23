@@ -1,5 +1,12 @@
 # Daily
 
+## 23-11-22
+* Started **User-defined-functions**.
+* Syntax for **definition and declaration** of functions.
+* Default return type for functions is **integer**?
+* Discussed **formal and actual parameters (arguments)**.
+* Discussed the working of the functions.
+
 ## 22-11-22
 * Did Assessment in Computer Lab.
 
