@@ -1,5 +1,12 @@
 # Daily
 
+## 23-11-22
+* Studied **Fresnel's Biprism** working and applications
+* Studied few derivations based on Biprism.
+* Studied **Newton's Rings** apparatus and working.
+* Studied derivations based on Newton's Rings.
+
+
 ## 22-11-22
 * Attended Quiz 1.
 
