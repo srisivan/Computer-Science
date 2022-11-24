@@ -1,5 +1,8 @@
 # Daily
 
+## 24-11-22 (Lab)
+* Did an experiment to find the refractive index of a given liquid using a travelling microscope.
+
 ## 23-11-22
 * Studied **Fresnel's Biprism** working and applications
 * Studied few derivations based on Biprism.
