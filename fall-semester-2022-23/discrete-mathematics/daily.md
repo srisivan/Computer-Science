@@ -1,5 +1,9 @@
 # Daily
 
+## 24-11-22
+* Discussed methods of solving recurrence functions.
+* Attempted quiz.
+
 ## 21-11-22
 * Discussed the ways of distributing various items into various places.
 
