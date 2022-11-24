@@ -1,5 +1,8 @@
 # Daily
 
+## 24-11-22
+* Attempted Quiz. Was easy.
+
 ## 22-11-22
 * Introduced **Poisson Distribution** 
 * Problems on Poisson Distribution.
