@@ -1,5 +1,9 @@
 # Daily
 
+## 25-11-22
+* Discussed procedure of solving recurrence functions.
+* Discussed **Gossip Problem**.
+
 ## 24-11-22
 * Discussed methods of solving recurrence functions.
 * Attempted quiz.
