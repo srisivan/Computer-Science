@@ -1,5 +1,9 @@
 # Daily
 
+## 25-11-22
+* Did a problem on fitting Poisson Distribution
+* Introduced **Normal Distribution** or **Gaussian Distribution**.
+
 ## 24-11-22
 * Attempted Quiz. Was easy.
 
