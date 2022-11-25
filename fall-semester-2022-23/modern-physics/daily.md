@@ -1,5 +1,13 @@
 # Daily
 
+## 25-11-22
+* Explained **Diffraction**
+* Diffraction:
+1. **Fresnel Diffraction**
+2. **Fraunhofer Diffraction**
+
+* Difference between interference and diffraction.
+
 ## 24-11-22 (Lab)
 * Did an experiment to find the refractive index of a given liquid using a travelling microscope.
 
