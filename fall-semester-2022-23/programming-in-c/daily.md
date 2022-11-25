@@ -1,5 +1,9 @@
 # Daily
 
+## 25-11-22
+* Explained workings of user-defined function.
+* Explained return statements in function.
+
 ## 23-11-22
 * Started **User-defined-functions**.
 * Syntax for **definition and declaration** of functions.
