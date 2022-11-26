@@ -24,6 +24,21 @@ float probability_density(float lambda, int x)          // Poisson Probability D
     return (exp(neg_lambda) * pow(lambda, x))/(factorial(x));
 }
 
+int round_off(float num)
+{
+    float diff = ((int)num - num);
+
+    if (diff < 0)
+        diff = ((-1)*diff);
+
+    if (diff >= 0.5)
+        return ((int)num + 1);
+    else
+        return ((int)num);
+
+    return 0;
+}
+
 int main()
 {
     int x[MAX];        // discrete random variable
@@ -72,7 +87,7 @@ int main()
     for (int i = 0; i < data_size; i++)
     {
         p_x[i] = probability_density(lambda, x[i]);
-        f1[i] = (int)(p_x[i] * sum_f);
+        f1[i] = round_off(p_x[i] * sum_f);
     }
 
     for (int i = 0; i < data_size; i++)
