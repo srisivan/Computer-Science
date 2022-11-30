@@ -1,5 +1,10 @@
 # Daily
 
+## 29-11-22
+* Introduced **Standard Normal Distribution**
+* Discussed how to use **Standard Normal Distribution Area Sheet**
+* Solved various problems based on above concepts.
+
 ## 25-11-22
 * Did a problem on fitting Poisson Distribution
 * Introduced **Normal Distribution** or **Gaussian Distribution**.
