@@ -1,5 +1,19 @@
 # Daily
 
+## 30-11-22
+* Introduced methods of **passing arrays into functions**.
+* **Passing and returning strings to and from functions.**
+* Should learn **stack and heap memory**.
+* Should learn **pointers**, **const** and **static**.
+* Discussed **Recursion**
+1. **Direct**
+2. **Indirect**
+
+## 29-11-22
+* Discussed Functions in lab.
+* Worked through different iterations of arguments and return statements.
+* Explored **pass-by-value** and **pass-by-reference**.
+
 ## 25-11-22
 * Explained workings of user-defined function.
 * Explained return statements in function.
