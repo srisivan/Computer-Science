@@ -1,5 +1,23 @@
 # Daily
 
+## 30-11-22
+* Introduced **Gauss' Law of Magnetic Field**: **_Total magnetic flux passing through any closed surface is zero._**
+* Introduced **Lorentz Equation**: Magnetic force on moving charged particles.
+* Introduced Differential form of Gauss' Law of Magnetic Fields.
+* Introduced **Faraday's Law**: **_Changing magnetic flux through a surface induces an emf in any boundary path on that surface, and a changing magnetic field induces a circulating electric field._**
+* Introduced **Differential form of Faraday's Law**.
+
+## 29-11-22
+* Introduced **Electromagnetic Theory**
+* Introduced elements of **EMT**:
+1. **Gradient**
+2. **Divergence**
+3. **Curl**
+
+* Introduced **Gauss' Law**: **_Flux of electric field passing through any closed surface is directly proportional to the total charge enclosed within the surface._**
+* Derived **Differential form of Gauss' Theorem**.
+* Introduced **Stokes' Theorem**
+
 ## 25-11-22
 * Explained **Diffraction**
 * Diffraction:
