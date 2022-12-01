@@ -1,5 +1,17 @@
 # Daily
 
+## 1-12-22
+* Disussed **Principles of Mathematical Induction**.
+* Identify the **mathematical statement** to be verified. Designate it as **P(n)**.
+* **Basic Step**: Prove **P(n)** is true.
+* **Inductive Hypothesis**: Assume **P(K)** is true.
+* **Inductive Step**: Using **Inductive Hypothesis**, Prove **P(K+1)** is true.
+* **Conclusion**: Hence **P(n)** is true for all n.
+
+
+## 30-11-22
+* Discussed **Generating Functions** as a way of solving Recurrence Relation.
+
 ## 25-11-22
 * Discussed procedure of solving recurrence functions.
 * Discussed **Gossip Problem**.
