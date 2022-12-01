@@ -1,5 +1,19 @@
 # Daily
 
+## 1-12-22
+* Introduced **Exponential Distribution**.
+* Calculated **Mean and Variance** of Exponential Distribution.
+* **Mean**: 1/lambda
+* **Variance**: 1/lambda
+* Discussed Problems based on Exponential Distribution.
+* Discussed how problems may come in CAT-2.
+
+1. Integral/Summation of f(x) = 1 for all distribution.
+2. Find Mean and Variance
+3. Word Problems
+4. Fit distribution
+5. Moment-generating Function.
+
 ## 29-11-22
 * Introduced **Standard Normal Distribution**
 * Discussed how to use **Standard Normal Distribution Area Sheet**
