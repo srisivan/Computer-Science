@@ -1,5 +1,16 @@
 # Daily
 
+## 1-12-22
+* Saw the experimental setup of **Newton's Rings**.
+* A mirror is oriented at a 45 degree angle facing a monochromatic light source.
+* Beneath the mirror is a plano-convex lens, placed on a reflective surface.
+* The light from the source is reflected by the mirror and passes through the lens.
+* Some part of the light is reflected back while some is refracted through the lens and reflected by the reflective material.
+* Since there's a **path difference** between the two rays, they form **coherent sources**.
+* A microscope is oriented so as to view the **interference pattern**.
+* Since the plano-convex lens is circular in shape, the interference also forms **concentric circles**. These are **Newton's Rings**.
+
+
 ## 30-11-22
 * Introduced **Gauss' Law of Magnetic Field**: **_Total magnetic flux passing through any closed surface is zero._**
 * Introduced **Lorentz Equation**: Magnetic force on moving charged particles.
