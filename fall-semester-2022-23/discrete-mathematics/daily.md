@@ -1,5 +1,8 @@
 # Daily
 
+## 19-12-22
+* Discussed CAT 2 paper.
+* Discussed **Eulerian and Hmailtonian Graphs.**
 ## 1-12-22
 * Disussed **Principles of Mathematical Induction**.
 * Identify the **mathematical statement** to be verified. Designate it as **P(n)**.
