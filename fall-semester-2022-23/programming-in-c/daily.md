@@ -1,5 +1,8 @@
 # Daily
 
+## 19-12-22
+* Disussed CAT 2 paper.
+
 ## 30-11-22
 * Introduced methods of **passing arrays into functions**.
 * **Passing and returning strings to and from functions.**
