@@ -2,7 +2,7 @@
 
 **Faculty**: 
 1. Veera Venkata Ramesh E (Theory)
-2. Sushma Kumari
+2. Sushma Kumari (Lab)
 
 
 ## Syllabus
