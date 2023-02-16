@@ -13,8 +13,6 @@
 | Octal | 8 | 0-7 |
 | Hexadecimal | 16 | 0-9 A-F |
 
-**Question**: What are different applications of the respective systems?
-
 #### Boolean Operations
 
 **Basic**:
@@ -58,3 +56,9 @@ Because, for all inputs, output is zero. **Should Research further**.
 
 **Synchronous & Asynchronous Processes**
 - When all the Flipflops (registers) are working in one direction - doing the same processes, they are in sync.
+
+
+### Questions
+1. What are different applications of the number systems?
+2. What _are_ Flip-Flops, exactly?
+3. Should learn more about Memory.
