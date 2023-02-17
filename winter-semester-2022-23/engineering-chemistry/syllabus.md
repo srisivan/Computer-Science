@@ -6,3 +6,13 @@
 
 
 ## Syllabus
+
+| Module | Concepts |
+| --- | --- |
+| 1 | Water Technology |
+| 2 | Water Treatment |
+| 3 | Corrosion | 
+| 4 | Corrosion Control |
+| 5 | Electrochemical Energy Systems |
+| 6 | Fuels and Combustion |
+| 7 | Polymers |
