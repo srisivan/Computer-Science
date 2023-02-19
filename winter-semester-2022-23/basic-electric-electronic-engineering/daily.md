@@ -38,7 +38,7 @@
 
 ### Three parameters of BEEE
 1. **Resistance (R)**
-2. **Inductance (I)**
+2. **Inductance (L)**
 3. **Capacitance (C)**
 
 These are known as **passive elements**.
