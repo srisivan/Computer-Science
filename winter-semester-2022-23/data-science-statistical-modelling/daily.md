@@ -1,5 +1,10 @@
 # Daily
 
+## 20-02-23
+
+Gave an introduction to R language. Worked out some problems in the console.
+Learnt how to initialize and operate on column vectors.
+
 ## 16-02-23
 
 1. Large set of data: Population.
