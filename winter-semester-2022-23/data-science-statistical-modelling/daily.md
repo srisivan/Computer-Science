@@ -1,6 +1,6 @@
 # Daily
 
-## 20-02-23
+## 20-02-23 (Lab)
 
 1. Gave an introduction to R language. Worked out some arithmetic problems in the console.
 2. Learnt how to initialize and operate on column vectors.
