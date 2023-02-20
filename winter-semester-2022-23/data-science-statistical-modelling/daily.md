@@ -2,8 +2,8 @@
 
 ## 20-02-23
 
-Gave an introduction to R language. Worked out some problems in the console.
-Learnt how to initialize and operate on column vectors.
+1. Gave an introduction to R language. Worked out some arithmetic problems in the console.
+2. Learnt how to initialize and operate on column vectors.
 
 ## 16-02-23
 
