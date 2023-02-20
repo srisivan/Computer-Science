@@ -1,5 +1,14 @@
 # Daily
 
+## 20-02-23
+
+1. Discussed **truth** as given by Mahatma Gandhi.
+2. Discussed **non-violence** as a doctrine by Gandhi.
+
+
+Mahatma Gandhi believed that cleansing the mind is the most toughest task of all.
+He first said **Truth is God** then changed **God is Truth**.
+
 ## 15-02-23
 
 1. What is **truth**?
