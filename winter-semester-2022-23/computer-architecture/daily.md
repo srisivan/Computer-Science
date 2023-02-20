@@ -1,5 +1,33 @@
 # Daily
 
+## 20-02-23
+
+### Combinational Logic Circuits.
+Ways of optimising the logic circuits:
+
+1. Traditional Medthod
+2. Small Scale Integration (SSI) - Usage of Integrated Circuits wherein only one type of logic gate is present (for ex: AND, OR, etc). 
+3. Medium Scale Integration (MSI) - Usage of Integrated Circuits wherein one/more types of logic gates are present (for ex: 3 AND gates, 1 OR gate, etc).
+- Adder/Subtracter
+- Mux/Demux
+- Encoder/decoder
+- Code Converter
+4. Large Scale Integration (LSI)
+- ROM
+- PLA
+5. Very Large Scale Integration (VLSI) - Field Programmable Grid Array
+- Verilog
+- VHDL
+
+
+### Scheme of learning
+
+1. Architecture
+2. Arithmetic concepts (+, -, *, /)
+3. Memory
+4. Interface
+5. Virtual Memory (Cache, external)
+
 ## 16-02-23
 
 ### Digital logic and Design Fundamentals.
