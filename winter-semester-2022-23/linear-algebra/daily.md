@@ -1,5 +1,28 @@
 # Daily
 
+## 22-02-23
+
+### Rank of A matrix:
+
+**Definition**: Order of the highest order non-zero minor is said to be the rank of a matrix.
+
+**Properties**:
+
+1. rank(null matrix) = 0
+2. rank(identity matrix order n) = n
+3. rank(mat mxn) = min(m,n)
+4. rank(A) = m, rank(B) = n: rank(AB) <= min(m,n)
+5. rank(AB) >= rank(A) + rank(B) - n. Where n is order of A and B.
+6. rank(A + B) <= rank(A) + rank(B)
+7. rank(A - B) >= rank(A) - rank(B)
+8. rank(A) = rank(A transpose)
+
+**Echelon Method**:
+
+1. Leading element (1,1) should be 1.
+2. Elements (2,1), (3,1) and (3,2) should all be zeroes.
+3. Then, rank of the matrix will be the number of non-zero rows.
+
 ## 20-02-23
 
 ### Properties of Determinants
