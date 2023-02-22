@@ -1,5 +1,11 @@
 # Daily
 
+## 22-02-23
+
+1. Discussed about political leaders past and present.
+2. Discussed characteristics that a leader must have.
+3. Took examples of various leaders in the past and the present and compared them.
+
 ## 20-02-23
 
 1. Discussed **truth** as given by Mahatma Gandhi.
