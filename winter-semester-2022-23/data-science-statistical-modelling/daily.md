@@ -1,5 +1,9 @@
 # Daily
 
+## 28-02-23
+
+1. Did problems based on **lines of regression.**
+
 ## 21-02-23
 
 ### Correlation Coefficient
@@ -7,8 +11,8 @@
 * Correlation coefficient is a measure of the relation between any two variables x and y denoted by r_xy.
 * r_xy = n(sum(xy)) - sum(x)sum(y) / root(n(sum(x^2)) - (sum(x)^2)) * root(n(sum(y^2)) - (sum(y)^2))
 * Known as Pearson Correlation Coefficient.
-* sigma_x = root((sum(x^2/n) - (sum(x)^2)/n))
-* sigma_y = root((sum(y^2/n) - (sum(y)^2)/n))
+* sigma_x = root((sum(x^2/n) - ((sum(x))/n)^2))
+* sigma_y = root((sum(y^2/n) - ((sum(y))/n)^2))
 * y = a + bx
 * x = c + dy
 * -1 < r_xy < 1
