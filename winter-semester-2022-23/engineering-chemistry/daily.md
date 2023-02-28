@@ -1,5 +1,17 @@
 # Daily
 
+## 28-02-23
+
+1. Hardness is caused by **multi-valent cat-ions**.
+2. **Not caused by single-valent cat-ions**.
+3. Learnt **action of soaps**.
+4. Estimation of hardness by EDTA method.
+* Calculation of normality of standard CaCO3 / standard hard water
+* Standardization of EDTA
+* Estimation of Total hardness
+* Estimation of permanent hardness
+* Estimation of temporary hardness
+
 ## 21-02-23
 
 1. Started Module 1: Water Hardness.
