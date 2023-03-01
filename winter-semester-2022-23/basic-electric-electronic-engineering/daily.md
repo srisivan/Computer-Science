@@ -1,5 +1,23 @@
 # Daily
 
+## 01-03-23
+
+1. Taught **Mesh Analysis**.
+2. Mesh analysis: Used to measure **mesh current**(closed path current) & **branch current**.
+3. [V] = [I][R]
+4. V, I and R: matrices.
+5. [R]
+* Square, summetric matrix.
+* Order: number of loops.
+* Diagonal elements: sum of resistances in respective loops.
+* Non-diagonal elements (i,j): resistances common to ith and jth loops. If currents are travelling in opposite directions, magnitude is negative.
+6. [V]:
+* Voltage soueces in respective loops.
+* If current goes into positive terminal and exits through negative terminal, sign is negative.
+7. Current sources:
+* Current Sources are not preffered in mesh analysis.
+* Convert current sources into equivalent voltage sources.
+
 ## 17-02-23
 
 ### Terminology
