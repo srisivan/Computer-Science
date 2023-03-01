@@ -2,7 +2,7 @@
 
 ## 01-03-23
 
-1. Introduced open-source website (Circuit Verse)[circuitverse.org] for modelling logic circuits.
+1. Introduced open-source website [Circuit Verse](https://circuitverse.org/) for modelling logic circuits.
 2. Introduced many components of logic circuits:
 * Inputs
 * Outputs: LED buld, bit display, etc.
