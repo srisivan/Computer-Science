@@ -1,5 +1,25 @@
 # Daily
 
+## 01-03-23
+
+1. Solved problems dealing with various cases in the rank method for solving linear equations.
+
+**Important topics in Module 1**:
+
+1. Properties of determinants
+2. Solving system of linear equations using rank method.
+
+## 28-02-23
+
+### Solving system of linear equations by rank method
+
+1. Find the augmented matrix [A,B] of system of linear equation.
+2. Find rank of A and [A,B] by only applying elementary row operations.
+3. Cases:
+* **Case 1**: rank(A) = rank(A,B) = n [number of unknowns]: system is **consistent and has unique solution**.
+* **Case 2**: rank(A) = rank(A,B) < n: system is **consistent and has infinitely many solutions**.
+* **Case 3**: rank(A) != rank(A,B): system is **inconsistent and has no solutions**.
+
 ## 22-02-23
 
 ### Rank of A matrix:
