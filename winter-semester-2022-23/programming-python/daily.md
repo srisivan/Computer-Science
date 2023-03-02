@@ -1,5 +1,21 @@
 # Daily
 
+## 02-03-23
+
+1. Learnt variables & assignment.
+2. Swapping
+3. Python doesn't support increment/decrement operators.
+4. Supports multi-line statements.
+
+
+**Problem analysis chart**
+
+1. Given data
+2. Required results
+3. Processing required
+4. Solution alternatives
+5. Pseudocode
+
 ## 28-02-23
 
 ### Introduction
