@@ -1,5 +1,11 @@
 # Daily
 
+## 02-03-23
+
+1. Solved problems relating to estimation of hardness of water by EDTA method.
+2. Learnt about scale and sludge due to hardness of water. 
+3. Causes, prevention, treatment.
+
 ## 28-02-23
 
 1. Hardness is caused by **multi-valent cat-ions**.
