@@ -1,5 +1,11 @@
 # Daily
 
+## 02-03-23
+
+1. Properties of **coefficient of regression**.
+2. Solved problems relating to regression and coefficient of regression.
+
+
 ## 28-02-23
 
 1. Did problems based on **lines of regression.**
