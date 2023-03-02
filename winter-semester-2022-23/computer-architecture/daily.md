@@ -1,6 +1,46 @@
 # Daily
 
-## 01-03-23
+## 02-03-23
+
+Introduced **Von-Newman Architecture** and **Haward Architecture** (introduced by IAS: **Institute of Advanced Science**)
+
+**Von-Newmann Architecture**
+
+1. Two duty cycle per instruction.
+2. Pipeline is not possible.
+3. Same memory space for data and program memory.
+
+**Haward Architecture**
+
+1. One duty cycle per instruction.
+2. Pipeline is possible.
+3. Different memory locations for data and program memory.
+
+- All architectures are derived from above two architectures.
+
+**Microprocessors**
+
+1. General purpose computer (GPC)
+2. Components are seperate.
+
+
+**Microcontrollers**
+
+1. Used for a specific purpose
+2. Components are combined.
+
+
+**Memory of IAS**
+
+1. 1000 Storage location: 1 word.
+2. 1 word: 40 bits.
+3. 40 bits:
+* 0-7 bits: OP Code
+* 7-20 bits: Address.
+
+Left instruction and Right instruction.
+
+## 01-03-23 (LAB)
 
 1. Introduced open-source website [Circuit Verse](https://circuitverse.org/) for modelling logic circuits.
 2. Introduced many components of logic circuits:
