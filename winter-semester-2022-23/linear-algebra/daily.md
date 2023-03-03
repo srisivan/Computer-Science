@@ -6,7 +6,7 @@
 
 **Cramer's Rule**:
 
-[A][X] = [B]
+mat(A) * mat(X) = mat(B)
 
 [X]: Unknowns
 [A]: Coefficients
