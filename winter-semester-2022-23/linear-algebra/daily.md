@@ -8,9 +8,9 @@
 
 mat(A) * mat(X) = mat(B)
 
-[X]: Unknowns
-[A]: Coefficients
-[B]: Solutions
+mat(X): Unknowns
+mat(A): Coefficients
+mat(B): Solutions
 
 1. Find determinant of matrix (del).
 2. Find (del_x), (del_y) and (del_z) of the matrix.
