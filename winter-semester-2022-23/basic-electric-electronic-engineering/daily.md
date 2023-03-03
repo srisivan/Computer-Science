@@ -1,5 +1,9 @@
 # Daily
 
+## 03-03-23 (LAB)
+
+Used a breadboard, resistors, ammeter and current source to estimate the mesh and nodal current in a circuit. 
+
 ## 03-03-23
 
 Solved a problem relating to **mesh analysis**.
