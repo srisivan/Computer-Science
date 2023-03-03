@@ -1,5 +1,39 @@
 # Daily
 
+## 03-03-23
+
+Solved a problem relating to **mesh analysis**.
+
+**Mesh Analysis**:
+1. Mesh (whole circuit)
+2. To find mesh current.
+3. Uses Kirchhoff Voltage Law.
+4. [R][I] = [V]
+5. [I] is unknown.
+
+**Nodal Analysis**:
+
+1. Node (Junctions in circuit)
+2. To find voltage across a node.
+3. Uses Kirchhoff Circuit Law.
+4. [1/R][V] = [I]. (1/R: **Conductance**)
+5. [V] is unknown.
+
+
+### Nodal Analysis
+
+[V]:
+
+1. Diagonal elements: sum of conductances of resistances connected to that junction.
+2. Non-diagonal elements (ij): sum of conductances of resistances common to ith and jth nodes.
+
+[I]:
+
+1. Convert voltage sources into current sources.
+2. Current injected: +ve
+3. Current exiting: -ve
+
+
 ## 01-03-23
 
 1. Taught **Mesh Analysis**.
