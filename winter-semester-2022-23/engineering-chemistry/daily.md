@@ -1,5 +1,44 @@
 # Daily
 
+## 03-03-23
+
+1. Solved problems in estimation of hardness in water by EDTA.
+2. Learnt about Sludge and Scale.
+
+### Boiler troubles:
+
+1. Sludge: Slimy, non-sticky ppt.
+2. Scale: Adherent and very sticky.
+3. Caustic Embrittlement
+4. Boiler Corossion
+5. Priming and Foaming
+
+**Sludge and Scale**
+
+Prevention:
+
+1. Internal conditioning
+2. External conditioning
+
+**Caustic Embrittlement**
+
+Prevention:
+
+1. Using Sodium Phosphate
+2. Adding tannin/lignin
+3. Adding Sodium sulphate.
+
+
+* **Foaming** and **Priming** occur together.
+
+
+### Important Topics in Module 1
+
+1. Dissolved oxygen - Winkler's Method
+2. Hardness - EDTA Method
+3. Boiler Troubles
+
+
 ## 02-03-23
 
 1. Solved problems relating to estimation of hardness of water by EDTA method.
