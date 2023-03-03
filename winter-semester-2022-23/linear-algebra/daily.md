@@ -1,5 +1,26 @@
 # Daily
 
+## 03-03-23
+
+### Module 2: Solving System of Linear Equations
+
+**Cramer's Rule**:
+
+[A][X] = [B]
+
+[X]: Unknowns
+[A]: Coefficients
+[B]: Solutions
+
+1. Find determinant of matrix (del).
+2. Find (del_x), (del_y) and (del_z) of the matrix.
+3. del_x: replace first column of [A] by [B] and find determinant.
+4. del_y: replace second column of [A] by [B], find determinant.
+5. del_z: replace third column of [A] by [B], find determinant.
+6. x = del_x/del
+7. y = del_y/del
+8. z = del_z/del
+
 ## 01-03-23
 
 1. Solved problems dealing with various cases in the rank method for solving linear equations.
