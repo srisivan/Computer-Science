@@ -1,5 +1,29 @@
 # Daily
 
+## 04-03-23
+
+### Functional Block Diagram of a Computer.
+
+The process of executing an instruction.
+
+**Sample Code**:
+
+1. **1000**: LOAD 5
+2. **1001**: ADD 6
+3. **1002**: STR 2000
+
+**Components of executing an instruction**:
+
+1. **Program Counter** (PC)
+2. **Memory Address Register** (MAR)
+3. **Memory Buffer Register** (MBR)
+4. **Instruction Buffer Register** (IBR)
+5. **Instruction Register** (IR)
+6. **Control Unit** (CU)
+7. **Accumulator** (AC)
+
+PC -> MAR -> MBR -> IBR -> IR (cu) -> Memory -> AC -> Output
+
 ## 02-03-23
 
 Introduced **Von-Newman Architecture** and **Haward Architecture** (introduced by IAS: **Institute of Advanced Science**)
