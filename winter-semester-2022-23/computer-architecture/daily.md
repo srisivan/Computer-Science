@@ -22,7 +22,7 @@ The process of executing an instruction.
 6. **Control Unit** (CU)
 7. **Accumulator** (AC)
 
-PC => MAR -> MBR -> IBR -> IR (cu) -> Memory -> AC -> Output
+PC => MAR => MBR => IBR => IR (CU) => Memory => AC => Output
 
 ## 02-03-23
 
