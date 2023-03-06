@@ -1,5 +1,39 @@
 # Daily
 
+## 06-03-23
+
+Learnt statistics and tabulation in R langauge.
+
+### To make a table:
+
+1. Make individual columns with the syntax: col_name = c(n1, n2... n3)
+2. Make a table with the syntax: table_name = data.frame(col_1, col_2, ... col_n)
+
+
+### To make a table with a particular feature:
+
+For example, gender in employees' list.
+
+1. Syntax: genders_male = subset(emp_info, emp_info$gender == "male")
+2. gender_female = subset(emp_info, emp_info$gender == "female")
+
+
+### To get an overall summary of a table:
+
+1. Syntax: summary(emp_info)
+
+### Line Plot
+
+plot(table, type = 'l', main = "Title", xlab = "X label", ylab = "y label", col = "colour")
+
+### Bar Plot:
+
+1. Syntax: barplot(table, beside = T, xlim = c(1,n), ylim = c(0, n), col = c("colour1", "colour2"), legend = rownames(table))
+
+### Box Plot
+
+boxplot(chatacteristic_1~characteristic_2, cd = c("colour1", "colour2"))
+
 ## 02-03-23
 
 1. Properties of **coefficient of regression**.
