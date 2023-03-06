@@ -1,5 +1,17 @@
 # Daily
 
+## 06-03-23
+
+**Inverse Rule**
+
+* AX = B
+* X = inverse(A) * B
+
+* inverse(A) = adjoint(A) / determinant(A)
+
+* If A = (a, b, c, d), inv(A) = (d, -b, -c, a)
+* Inverse of 3x3 matrix is transpose of its cofactor matrix.
+
 ## 03-03-23
 
 ### Module 2: Solving System of Linear Equations
