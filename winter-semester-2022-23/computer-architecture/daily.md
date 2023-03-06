@@ -1,5 +1,65 @@
 # Daily
 
+## 06-03-23
+
+Learnt **multiplexer** and **de-multiplexer**.
+
+* **Multiplexer**: Data selector. Selecting one output from numerous inputs.
+* **De-multiplexer**: Data distributor. Giving numerous outputs for single input.
+
+### Multiplexer
+
+* Number of inputs: 2^n.
+* Number of selection signals: n
+
+| S0 | S1 | y |
+| --- | --- | --- |
+| 0 | 0 | A |
+| 0 | 1 | B |
+| 1 | 0 | C |
+| 1 | 1 | D |
+
+* y = S0'S1'(A) + S0'S1(B) + S0S1'(C) + S0S1(D)
+
+
+### De-multiplexer
+
+| S0 | S1 | A | B | C | D |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 0 | y | 0 | 0 | 0 |
+| 0 | 1 | 0 | y | 0 | 0 |
+| 1 | 0 | 0 | 0 | y | 0 |
+| 1 | 1 | 0 | 0 | 0 | y |
+
+* A = S0'S1'(y)
+* B = S0'S1 (y)
+* C = S0S1' (y)
+* D = S0S1 (y)
+
+
+### Adder:
+
+* Register: Address => Content
+
+1. R1: A = 01 => 0101
+2. R2: B = 10 => 1010
+3. R3: C = 11 => A + B
+
+* Even number of registers needed.
+
+
+### Instruction Types
+
+1. Data transfer
+- Memory to Memory
+- Memory to Register
+- Register to Memory
+2. Data Manipulation
+- Arithmetic
+- Logic & bit manipulation
+- Shift Instruction
+3. Program controlled instruction / call & subroutine instruction.
+
 ## 04-03-23
 
 ### Functional Block Diagram of a Computer.
