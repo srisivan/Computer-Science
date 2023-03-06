@@ -1,5 +1,12 @@
 # Daily
 
+## 06-03-23 (Lab)
+
+1. Gave an introduction/demo of the lab practices.
+2. Molarity, normality.
+3. Different apparatus in the lab.
+
+
 ## 03-03-23
 
 1. Solved problems in estimation of hardness in water by EDTA.
