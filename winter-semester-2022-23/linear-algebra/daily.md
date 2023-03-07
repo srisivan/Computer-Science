@@ -2,6 +2,29 @@
 
 ## 06-03-23
 
+### Important Stuff:
+
+**Module 1**:
+
+1. Properties of Determinants.
+2. Rank method of solving system of equations.
+
+
+**Module 2**:
+
+1. Cramer's Rule
+2. Inverse method for solving system of equations.
+3. Inconsistency / consistency
+
+
+### Module 3
+
+1. Gauss Elimination Method
+2. Gauss Jordan Method
+
+
+## 06-03-23
+
 **Inverse Rule**
 
 * AX = B
