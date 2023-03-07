@@ -1,5 +1,46 @@
 # Daily
 
+## 07-03-23
+
+### Control Structures
+
+1. Sequential Structures
+2. Selection
+3. Repetition
+
+
+**Selection**:
+
+1. if
+2. if-else
+3. if-elif-else
+
+**Repetition**:
+
+1. While
+2. For
+
+* // : used for integer division
+* / : Float division
+* % : Modulus
+
+
+### LAB
+
+Worked out problems regarding control structures.
+
+**Representations**:
+
+1. bin(num): binary representation
+2. oct(num): Octal representation
+3. hex(num): Hexadecimal representation
+
+**Swapping**:
+
+* inp = input()
+* x, y = inp.split(' ')
+* x, y = y, x
+
 ## 02-03-23
 
 1. Learnt variables & assignment.
