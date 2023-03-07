@@ -1,5 +1,10 @@
 # Daily
 
+## 07-03-23
+
+1. Learnt **multiple correlation**: One variable may be influenced by many other variables. 
+2. Learnt **Partial Correlation Coefficient**: Correlation of x and y ignoring effect of z.
+
 ## 06-03-23
 
 Learnt statistics and tabulation in R langauge.
