@@ -1,5 +1,43 @@
 # Daily
 
+## 07-03-23
+
+### Contents:
+
+1. External water softening methods
+2. Specifications of water use. (ICMR, WHO)
+3. Unit processes in water treatment for municipal supply
+4. Domestic water purification
+
+
+### External conditioning:
+
+1. Lime-soda process
+2. Zeolite process (removes only cat-ions)
+3. Ion-exchange process (removes both cat-ions and an-ions)
+
+
+### Lime-soda Process:
+
+* Lime: Ca(OH)2
+* Soda: Na2CO3
+
+* Lime reacts only with **temporary hardness causing salts**.
+* Lime doesn't react with CaCl2 and CaSO4. It doesn't remove permanent hardness.
+
+
+**Cold Lime Soda Process**
+
+1. ppt reactions with lime are very slow.
+2. Adding coagulants - to trap fine ppt and make it settle down.
+3. Increases pH of water - removes acidic impurities - prevents acidic corrosion.
+
+
+* Reactions of Lime and Soda
+* Removal of free mineral acids
+* Lime removes CO2 and H2S
+* Reactions of sodium aluminate
+
 ## 06-03-23 (Lab)
 
 1. Gave an introduction/demo of the lab practices.
