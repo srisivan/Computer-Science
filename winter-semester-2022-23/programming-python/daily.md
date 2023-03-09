@@ -1,5 +1,14 @@
 # Daily
 
+## 09-03-23
+
+### Loops.
+
+1. While
+2. For
+
+Learnt syntax, logic.
+
 ## 07-03-23
 
 ### Control Structures
