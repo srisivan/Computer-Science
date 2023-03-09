@@ -1,5 +1,11 @@
 # Daily
 
+## 09-03-23
+
+1. Learnt in depth about **Register Files**.
+2. Register adder.
+3. Instruction types.
+
 ## 06-03-23
 
 Learnt **multiplexer** and **de-multiplexer**.
