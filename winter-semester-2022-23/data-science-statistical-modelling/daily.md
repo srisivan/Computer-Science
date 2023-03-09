@@ -1,5 +1,10 @@
 # Daily
 
+### 09-03-23
+
+1. Learnt three methods to solve **multiple regression**.
+2. Solved problems based on same concept.
+
 ## 07-03-23
 
 1. Learnt **multiple correlation**: One variable may be influenced by many other variables. 
