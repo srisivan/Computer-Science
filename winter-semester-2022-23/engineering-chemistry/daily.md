@@ -1,5 +1,13 @@
 # Daily
 
+## 09-03-23
+
+1. Learnt how to calculate amount of lime and soda needed to soften water of given volume & given salts.
+2. Solved problems based on the same.
+3. Learnt overview of the Zeolite process & workings.
+4. Saw the chemical reactions required.
+5. Touched a bit on Ion-Exchange process.
+
 ## 07-03-23
 
 ### Contents:
