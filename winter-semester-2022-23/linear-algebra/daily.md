@@ -1,5 +1,17 @@
 # Daily
 
+## 10-03-23
+
+**Module 3 - Gauss' Elimination Method**
+
+To reduce augmented matrix to row echelon, do the following steps:
+
+1. Locate left-most column that isn't entirely zeroes.
+2. Interchange top row with another if necessary to bring a non-zero entry to the top of the column found in step 1.
+3. If element at the top of the column is b, multiply first row by (1/b) in order to introduce 1.
+4. Add suitable multiples of the top row to the rows below so that all entries below leading element 1 become zeroes.
+5. Cover top row in the matrix and begin again with step 1 applied to sub-matrix that remains. Continue until the entire matrix is in row echelon form.
+
 ## 06-03-23
 
 ### Important Stuff:
