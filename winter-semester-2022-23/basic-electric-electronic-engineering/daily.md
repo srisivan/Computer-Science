@@ -1,5 +1,29 @@
 # Daily
 
+## 10-03-23
+
+1. Learnt **Thevenian's Theorem**.
+
+### Thevenian's Theorem
+
+1. Associated with voltage sources.
+2. To find current flowing through a resistance, convert the whole ciruit into equivalent resistance and current source. This is **Thevenian Resistance (R_th)** and **Thevenian Voltage (V_th**.
+
+**To find R_th**:
+
+1. Remove **R_L**, find resistance across terminals. This is **R_th**.
+2. If Voltage sources - Short Circuit it.
+3. If current sources - Open Circuit.
+
+**To find V_th**:
+
+1. Remove R_L, find voltage across terminals. This is **V_th/V_o/c**.
+
+**For maximum power to flow through a single resistance**:
+
+1. R_L = R_th => Power consumption will be maximum.
+
+
 ## 03-03-23 (LAB)
 
 Used a breadboard, resistors, ammeter and current source to estimate the mesh and nodal current in a circuit. 
