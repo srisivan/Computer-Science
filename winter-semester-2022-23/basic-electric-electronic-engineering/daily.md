@@ -1,5 +1,10 @@
 # Daily
 
+## 10-03-23 (Lab)
+
+1. Learnt **Staircase Wiring** and how to make connections.
+
+
 ## 10-03-23
 
 1. Learnt **Thevenian's Theorem**.
