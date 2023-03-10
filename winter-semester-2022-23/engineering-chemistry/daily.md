@@ -1,5 +1,26 @@
 # Daily
 
+## 10-09-23
+
+1. Learnt Ion-Exchange process.
+2. Process, positives and negatives.
+
+### Ion-Exchange Process
+
+1. **Base materials**: Polystyrene & polyacrylate.
+2. **Cat-ion exchange resin**: SO3-, COO-, O- with H+ as **counter ion**. **(R-H+)**
+3. **An-ion exchange resin**: NMe3+, PR3+, SR2+ with OH- as **counter ion**. **(R+OH-)**.
+
+* Should not use Anion exchange resin first because Mg2+ and Ca2+ react and become precipitates, and leads to clotting.
+* After repeated usage, all H+ and OH- ions will be exhausted, replaced by cat-ions and an-ions. This is known as **resin exhaustion**,
+* **Resin Replenishment**: Cat-ions resin washed by **acids** (supplied by H+), An-ion resin washed by **bases** (supplied by OH-).
+
+**Advantages**:
+
+1. Highly acidic/basic water can be used.
+2. Produces very soft water (< 1 ppm).
+3. Good for use in high-pressure boilers.
+
 ## 09-03-23
 
 1. Learnt how to calculate amount of lime and soda needed to soften water of given volume & given salts.
