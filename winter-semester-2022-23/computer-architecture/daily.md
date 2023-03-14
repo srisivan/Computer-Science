@@ -1,5 +1,19 @@
 # Daily
 
+## 13-03-23
+
+**Portions for CAT 1**: Until Module 3 - upto multiplication algorithms (Booth's Algorithms).
+
+**Module 1**:
+
+1. Functional Block Diagram
+2. IAS
+3. Instructions and instruction types
+4. Addressing Modes
+- Implied
+- Immediate
+
+
 ## 09-03-23
 
 1. Learnt in depth about **Register Files**.
