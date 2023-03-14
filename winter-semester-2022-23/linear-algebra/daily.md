@@ -1,5 +1,21 @@
 # Daily
 
+## 14-03-23
+
+1. Learnt **Gauss-Jordan Method** to find inverse of a matrix.
+
+**Gauss-Jordan Method**
+
+1. Make augmented matrix (A:I) where A is given matrix, I is identity matrix of order n.
+2. Use elementary operations convert A to Identity matrix, while also applying the same to I.
+3. When A becomes I, the matrix which I has transformed into is the inverse.
+
+1. Solved porblems relating to the above method.
+
+## 13-03-23
+
+1. Solved some matrix problems using **Gauss' Elimination Method**.
+
 ## 10-03-23
 
 **Module 3 - Gauss' Elimination Method**
