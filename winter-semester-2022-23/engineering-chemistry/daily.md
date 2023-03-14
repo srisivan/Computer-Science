@@ -1,6 +1,24 @@
 # Daily
 
-## 10-09-23
+## 14-03-23
+
+1. Learnt about **requirements of water for domestic use**.
+2. Treatment of drinking water in municipality.
+4. Learnt **WHO/ICMR** specifications for water quality.
+5. Learnt about various methods for cleaning water: UV light, chlorination, Bleaching powder, etc.
+6. **Breakpoint chlorination / Free-residual chlorination**
+
+**Portions for CAT 1**
+
+1. Module 1: {EDTA, DO, other numericals} (25 marks)
+2. Module 2: {Water treatment methods} (25 marks)
+
+## 13-03-23 (Lab)
+
+1. Perfomed experiment in lab for estimation of total, permanent and temporary hardness in a given water sample.
+2. Performed titrations to achieve said goal.
+
+## 10-03-23
 
 1. Learnt Ion-Exchange process.
 2. Process, positives and negatives.
