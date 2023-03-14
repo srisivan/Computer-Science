@@ -1,5 +1,29 @@
 # Daily
 
+## 14-03-23
+
+**Student's t-Test**
+1. Probability curve of t-distribution is similar to normal distribution.
+
+**Uses**:
+
+Test the significance between:
+
+1. Mean of small sample and mean population
+2. Means of two samples
+
+## 13-03-23
+
+**Steps in Testing of Hypothesis**:
+
+1. The Null Hypothesis
+2. The Alternative Hypothesis
+3. The Test statistic
+4. The Calculated Value
+5. The Tabulated Value
+6. The Conclusion
+
+- Learnt how to find correlation coefficient in R.
 ### 09-03-23
 
 1. Learnt three methods to solve **multiple regression**.
