@@ -1,5 +1,10 @@
 # Daily
 
+## 15-03-23
+
+1. Made logic circuits in circuitverse.
+2. Logic gates using NAND and NOR gates.
+
 ## 13-03-23
 
 **Portions for CAT 1**: Until Module 3 - upto multiplication algorithms (Booth's Algorithms).
