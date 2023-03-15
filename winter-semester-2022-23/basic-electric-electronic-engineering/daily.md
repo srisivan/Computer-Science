@@ -1,5 +1,17 @@
 # Daily
 
+## 15-03-23 
+
+1. Solved some problems based on **Thevenian Theorem**.
+2. While simplifying a circuit:
+- **Voltage sources** can be reduced **when in series**.
+- **Current sources** can be reduced **when in parallel**.
+3. Reduce the whole circuit so that the resultant circuit exists between the two nodes.
+
+**Voltage sources in parallel**:
+
+1. Resultant voltage source: ((V1/R1) + (V2/R2)) / ((1/R1) + (1/R2))
+
 ## 10-03-23 (Lab)
 
 1. Learnt **Staircase Wiring** and how to make connections.
