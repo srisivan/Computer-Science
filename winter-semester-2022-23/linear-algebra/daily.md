@@ -1,5 +1,12 @@
 # Daily
 
+## 15-03-23
+
+1. Learnt **Gauss-Jordan Method** to solve system of linear equations.
+2. Augment matrix A with B (solutions).
+3. Make A into identity matrix using row operations.
+4. Since diagonal elements are 1, then x, y and z are equal to elements of the transformed matrix B.
+
 ## 14-03-23
 
 1. Learnt **Gauss-Jordan Method** to find inverse of a matrix.
