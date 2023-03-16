@@ -1,5 +1,20 @@
 # Daily
 
+## 14-03-23
+
+### Learnt Lists
+
+1. Allows mixture of different data types
+2. Lists within lists are allowed.
+3. list() - function converts some objects into lists.
+4. List * n: makes multiple copies of list & joins them together
+
+### List Slicing
+
+1. list[start:stop:step] -> Syntax
+2. list[::-1]: Reverse
+3. list[::1]: Forward
+
 ## 09-03-23
 
 ### Loops.
