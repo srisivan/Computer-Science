@@ -1,5 +1,29 @@
 # Daily
 
+## 16-03-23
+
+### Conversion of logic circuits into NAND and NOR equivalent cirucits.
+
+**NAND**:
+
+1. Draw logic diagram using basic logic gates
+2. If NAND implementation is asked, add bubbles near the OUTSIDE of the AND gates and INPUT SIDE to OR gates.
+3. Replace the inverter (NOT) using NAND inverter.
+4. Replace bubbles using NAND inverter.
+5. If more than 1 inverter in a single line, remove them.
+6. Replace all basic gates using NAND gates.
+
+**NOR**:
+
+1. Add bubbles OUTSIDE the OR gates, and INPUT SIDE to the AND gates.
+2. Replace NOT with NOR inverter.
+3. Replace bubbles using NOR inverter.
+4. Convert all basic gates to NOR gates.
+
+**NOR**:
+
+1. 
+
 ## 15-03-23
 
 1. Made logic circuits in circuitverse.
