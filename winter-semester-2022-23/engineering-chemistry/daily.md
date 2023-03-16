@@ -1,5 +1,14 @@
 # Daily
 
+## 16-03-23
+
+### Water Treatment in Municipalities
+
+1. Removal of suspended impurities:
+* Lakes => Screening => Storage => Coagulation => Floatation & Clarification => Filtration
+2. Removal of micro-organisms (sterilization/disinfection):
+* Boiling => Bleaching Powder => Ozonation => Chlorination
+
 ## 14-03-23
 
 1. Learnt about **requirements of water for domestic use**.
