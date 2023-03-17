@@ -1,5 +1,26 @@
 # Daily
 
+## 17-03-23
+
+Learnt about various water filtration methods.
+
+1. Candle Filtration
+2. Activated Carbon Filtration
+3. Reverse Osmosis
+4. Electrodialysis
+5. De-Salination / De-mineralization
+
+
+**Electrodialysis**:
+
+1. CEM/CSM: Cat-ion Selective Membrane
+2. EM/ASM: An-ion Selective Membrane
+
+**Candle Filtration**:
+
+1. Filters only fine particles.
+2. Candles: Rigid porous ceramic/metallic barrier.
+
 ## 16-03-23
 
 ### Water Treatment in Municipalities
