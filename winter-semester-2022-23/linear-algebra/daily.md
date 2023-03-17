@@ -1,5 +1,26 @@
 # Daily
 
+## 17-03-23
+
+### Elementary Matrix
+
+Any elementary matrix E is obtained from applying one row operation to identity matrix of the same size.
+
+**Three Basic Operations**:
+
+1. Interchanging rows
+2. Multiplying by non-zero scalar
+3. Subtract / Add with any other rows
+
+**Note**: All elementary matrices are square.
+
+### Permutation Matrix
+
+1. Those which involve switching rows of identity matrix, denoted by P.
+2. P(ij): Denotes elementary matrix switching ith and jth rows. Then, P(ij) is a permutation matrix and P(ij) * A = B.
+3. B: Obtained from A by switching ith and jth rows.
+
+
 ## 15-03-23
 
 1. Learnt **Gauss-Jordan Method** to solve system of linear equations.
