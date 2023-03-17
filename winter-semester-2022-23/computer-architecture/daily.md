@@ -1,5 +1,27 @@
 # Daily
 
+## 17-03-23
+
+1. CISC/RISC
+2. ALU
+3. Data Path & Control Unit
+4. Microprogramming Control Unit
+5. Instruction Pipelining
+
+1. **CISC**: Complex Instruction Set Computer
+2. **RISC**: Reduced Instruction Set Computer
+
+### Computer Performance
+
+1. Time/Program = Time/Cycle * Cycle/Instruction * Instructions/Program
+
+### Pipelining
+
+1. Fetch
+2. Decode
+3. Encode
+
+
 ## 16-03-23
 
 ### Conversion of logic circuits into NAND and NOR equivalent cirucits.
