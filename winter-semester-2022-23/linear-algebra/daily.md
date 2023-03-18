@@ -1,5 +1,21 @@
 # Daily
 
+## 18-03-23
+
+### Multiplication by a Scalar
+
+* E(k, i) = elementary matrix corresponding to the row operation in which ith row is multiplied by a non-zero scalar k.
+* Also E(k, i) * A = B, where B is obtained by multiplying k to the ith row of A.
+
+### Adding multiples of rows
+
+* E(ki + j) = elementary matrix obtained from I by adding ki to jth row.
+* E(ki + j) * A = B, where B is obtained from A, adding ki to jth row.
+
+### Inverse
+
+Every elementary matrix is invertible, and its inverse is also an elementary matrix.
+
 ## 17-03-23
 
 ### Elementary Matrix
