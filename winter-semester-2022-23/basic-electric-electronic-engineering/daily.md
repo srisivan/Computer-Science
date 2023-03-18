@@ -1,5 +1,75 @@
 # Daily
 
+## 18-03-23
+
+### Relationship b/w V and I:
+
+1. **Resistance**: **V and I are in Phase**.
+2. **Inductance**: **I lags behind V by 90 degrees**.
+3. **Capacitors**: **I leads V by 90 degrees**.
+
+### Resistance-Inductive Circuit (RL)
+
+1. **V_R = I * R**
+2. **V_L = I * X_L**
+3. **X_L = 2 * pi * f * L**
+4. **V = V_R + j(V_L)**
+5. **|V| = root(V_R^2 + V_L^2)**
+6. **Power factor = cos (phi)**
+
+### Power Factor (S)
+
+**Types**:
+
+1. Active Power (Watts) (P)
+2. Reactive Power (VAR) (Q)
+
+* **VAR**: Voltage Ampere Reactive
+
+* S = P + j(Q): Inductance
+* S = P - j(Q): Capacitance
+
+1. P = |V||I| Cos phi
+2. Q = |V||I| Sin phi
+3. S = P + j(Q) = |V||I|
+
+**R-L series**:
+
+1. **Impedance**: Z = R + j(X_L); |Z| = root(R^2 + X_L^2)
+2. **Voltage**: V = IR + j(omega * L * I)
+3. Cos (phi) = R/|Z|
+4. tan (phi) = X_L/R
+5. sin (phi) = X_L/|z|
+
+* Units of L: **Henry**
+
+
+### Resistance - Capactiance circuit (RC)
+
+1. Impedance = Z = R - j(X_C)
+2. Which is leading/lagging determines R_L/R_C circuit, as Power Factor remains the same.
+3. Power factor: 
+* Leading Current: R_C
+* Lagging Current: R_L
+
+## 15-03-23
+
+### Module 2 - AC Circuits
+
+1. Single Phase: R (N) / Y (N) / B (N)
+2. Three Phase: RYB (N)
+* STAR supply
+* DELTA supply
+
+* **AC**: v(t) = Vm sin * omega * t
+* **Form factor**: rms value/avg. value
+* **Peak factor**: max value/avg. value
+
+In AC Circuits:
+
+1. Active Power
+2. Reactive Power
+
 ## 15-03-23 
 
 1. Solved some problems based on **Thevenian Theorem**.
