@@ -1,5 +1,12 @@
 # Daily
 
+## 20-03-23
+
+### Product of Elementary matrices
+
+1. Given matrix A is invertible if and only if it can be expressed as a product of elementary matrices.
+2. Using Gauss-Jordan method, each row operation to the augmented matrix (A|I) produces an elementary matrices.
+
 ## 18-03-23
 
 ### Multiplication by a Scalar
