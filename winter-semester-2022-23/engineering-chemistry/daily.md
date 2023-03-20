@@ -1,5 +1,9 @@
 # Daily
 
+## 20-03-23 (Lab)
+
+Performed second experiment in lab, to determine the amount of dissolved oxygen in sample water.
+
 ## 17-03-23
 
 Learnt about various water filtration methods.
