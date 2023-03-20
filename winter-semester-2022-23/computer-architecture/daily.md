@@ -1,5 +1,10 @@
 # Daily
 
+## 20-03-23
+
+1. Learnt Booth's Multiplication algorithm.
+2. Worked out some problems based on above algorithm.
+
 ## 17-03-23
 
 1. CISC/RISC
