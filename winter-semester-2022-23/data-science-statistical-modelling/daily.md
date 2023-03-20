@@ -1,5 +1,9 @@
 # Daily
 
+## 20-03-23
+
+1. Worked out problems which involved **Student's t-Test** and **f-Test**.
+
 ## 14-03-23
 
 **Student's t-Test**
