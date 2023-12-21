@@ -43,59 +43,46 @@ class Person
     private:
         string name;
         int age;
-    
+
     public:
         Person() {}
-        Person(string, int);
-        
-        bool check_validity();
-        int display();
+        Person(string x, int y): name(x), age(y) {}
+
+        bool is_valid()
+        {
+            if (age < 0)
+                return false;
+
+            for (int i = 0; i < name.length(); i++)
+            {
+                if (((name[i] >= 65) && (name[i] <= 90)) || (name[i] >= 97) && (name[i] <= 122))
+                    continue;
+                else
+                {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
 };
 
-Person::Person(string user_name, int user_age)
-{
-    name = user_name;
-    age = user_age;
-}
-
-bool Person::check_validity()
-{
-    if (age <= 0)
-        return false;
-        
-    for (int i = 0; i < name.length(); i++)
-    {
-        if (((name[i] >= 65) && (name[i] <= 90)) || ((name[i] >= 97) && (name[i] <= 122)))
-            continue;
-        else
-            return false;
-    }
-    return true;
-}
-
-int Person::display()
-{
-    cout << "Name: " << name << endl;
-    cout << "Age: " << age << endl;
-    
-    return 0;
-}
 
 int main()
 {
-   char name[50];
-   int age  = 0;
-   
-   cin >> name;
-   cin >> age;
-   
-   Person A(name, age);
-   
-    if (A.check_validity())
-       A.display();
+    string name;
+    int age = 0;
+
+    cin >> name;
+    cin >> age;
+
+     Person P1(name, age);
+
+    if (P1.is_valid())
+        cout << "Valid." << endl;
     else
-        cout << "Invalid" << endl;
-    
+        cout << "Invalid." << endl;
+
     return 0;
-    
 }
