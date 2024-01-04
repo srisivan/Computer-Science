@@ -61,9 +61,11 @@ Classes of Complexity (NP - Complete?)
 1. Context Sensitive Languages
 2. Context sensitive grammar (Type 1)
 3. Linear Bounded Automata (LBA)
-4. Recursive and Recursive Enumerable Language
-5. Unrestricted Grammar
-6. Turing Machine
+
+#### Module 5:
+1. Recursive and Recursive Enumerable Language
+2. Unrestricted Grammar
+3. Turing Machine
 
 
 * **Book**: Introduction to Automata Theory, Peter Linz
