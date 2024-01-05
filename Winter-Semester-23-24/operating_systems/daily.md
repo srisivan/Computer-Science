@@ -1,5 +1,58 @@
 # Principles of Operating Systems - CBS1006
 
+## 5 - January - 2024
+
+Software:
+  - Application Software
+  - System Software
+    - OS
+    - Editor
+    - Preprocessor
+    - Compiler
+    - Assembler
+    - Loader
+    - Linker
+
+Booting:
+  - Cold Booting: Starting system for very first time.
+  - Warm Booting: Starting the system again when already running. Restarting.
+
+Components of the computer:
+1. Main Memory: Random Access Memory (RAM)
+2. Secondary Memory:
+   - HDD: Hard Disk Drive
+   - SSD: Solid State Drive
+3. Cache Memory
+   - External cache
+   - On-chip cache
+4. CPU: Processor
+
+SMPS: Switched Mode Power Supply - Step Down Transformer => regulates power supply to the motherchip.
+
+Cache:
+  - Locality of Reference: Working principle of cache
+  - Temporal Locality: tendency of programs to use particular data items repeatedly.
+  - Spatial Locality: if a program accesses one memory address, it is likely to access other nearby address shortly after.
+
+POST: Power On Self Test:
+  - When you turn on your computer, the Power-On Self-Test (POST) is the first step. It is a series of diagnostic tests performed by the computer's hardware components to ensure they are functioning correctly.
+  - The POST checks the processor, memory (RAM), storage devices, and other essential hardware components. If any issues are detected, the system may halt and display an error message.
+
+BIOS: Basic Input Output System
+  - Once the POST completes successfully, the control is handed over to the BIOS. The BIOS is firmware stored on a chip on the motherboard.
+  - The BIOS initializes and configures hardware components, such as the CPU, memory, and peripherals, based on the information stored in the CMOS (Complementary Metal-Oxide-Semiconductor) memory.
+
+
+OS: Operating System Kernel:
+  - The boot loader then locates the kernel of the operating system and loads it into memory.
+  - The kernel is the core of the operating system, responsible for managing system resources, processes, and communication between hardware and software.
+
+Loader: Loads BIOS and OS from EEPROM (Electrically Erasable Programmable Read-Only-Memory) to the RAM.
+
+The user's programs are loaded after BIOS and OS.
+
+The user's programs main code files and executables are stored on Hard Disk and are loaded into the RAM as the need arises.
+
 ## 3 - January - 2024
 
 ### Modules
