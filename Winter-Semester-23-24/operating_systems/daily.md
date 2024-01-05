@@ -27,7 +27,7 @@ Components of the computer:
    - On-chip cache
 4. CPU: Processor
 
-SMPS: Switched Mode Power Supply - Step Down Transformer => regulates power supply to the motherchip.
+SMPS: Switched Mode Power Supply - Step Down Transformer => regulates power supply to the mother board.
 
 Cache:
   - Locality of Reference: Working principle of cache
