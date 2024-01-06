@@ -54,8 +54,8 @@ Communication:
 
 
 Bus Topology:
-  - Single, common transmission medium, with many systems connected to it. Any message sent by sender will be recieved by all the systems in the topology.
-  - Each system reads the message's header to see which system is the intended reciever is. If it is not the system in question, it just forwards the message.
+  - Single, common transmission medium, with many systems connected to it. Any message sent by sender will be received by all the systems in the topology.
+  - Each system reads the message's header to see which system is the intended receiver is. If it is not the system in question, it just forwards the message.
   - It uses broadcasting technique.
   - Disadvantage: Collision. When two or more systems use the transmission line to send messages simultaneously, there is a collision of messages.
   - Standard: **IEEE 802.3** - Ethernet. (IEEE: Institute of Electrical and Electronic Engineers)
