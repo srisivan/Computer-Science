@@ -14,7 +14,7 @@ Networks:
       - Wireless
         - Radio Waves
         - Electromagnetic Waves, etc.
-    - Protocol (Interoperability/compability)
+    - Protocol (Interoperability/compatibility)
 
 Types of Networks:
   - LAN: Local Area Network
@@ -43,14 +43,14 @@ LAN:
 
 Message:
   - Consists of a header and a data field.
-  - The header contains the address of the sender and the reciever. For example, if the sender is system 1 and the reciever is system 5, then the header contains 15.
+  - The header contains the address of the sender and the receiver. For example, if the sender is system 1 and the receiver is system 5, then the header contains 15.
   - The actual message is housed in the data field. 
 
 
 Communication:
   - Broadcasting: Message is sent to all the systems in the transmission line.
   - Multicasting: Information travels from groups of systems to other groups.
-  - Unicasting: Infromation travels from one system (sender) to another (reciever).
+  - Unicasting: information travels from one system (sender) to another (reciever).
 
 
 Bus Topology:
@@ -121,12 +121,12 @@ Wireless Networks:
 
 
 Star Topology
-  - Communication through a centralised hub. The message is passed from one system to another through the hub, which examines the MAC address, and transmits the message to the intended recepient.
+  - Communication through a centralized hub. The message is passed from one system to another through the hub, which examines the MAC address, and transmits the message to the intended recipient.
   - Advantages:
     - More Secure
     - No Collision occurs.
   - Disadvantages:
-    - If centralised hub fails, then the whole system fails.
+    - If centralized hub fails, then the whole system fails.
 
 
 Tree topology (Hierarchical topology):
@@ -194,7 +194,7 @@ Internet:
       - Local ISP
       - Regional ISP
       - National ISP
-      - Internation ISP
+      - International ISP
 
 Network Models:
   - OSI Model
