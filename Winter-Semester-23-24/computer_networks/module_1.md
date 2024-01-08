@@ -104,3 +104,99 @@ Extranet:
 * Storage Area Network (SAN): Multiple Databases are connected.
 * Personal Area Network (PAN): 3 - 4 systems.
 * Tiny Area Network (TAN): 2 systems.
+
+
+Wireless Networks:
+  - Types:
+    - System Interconnection: Interconnection of various components within a system. (Master-Slave connection).
+    - Wireless LAN
+    - Wireless WAN
+  - Connection:
+    - EM Spectrum
+    - Radio Waves
+    - Infra Red Waves
+    - Light Waves
+ - Wireless LAN: connection within a range of a few meters/kilometers - **IEEE 802.11**
+ - Wireless WAN: global connection using wireless technology - **IEEE 802.16**
+
+
+Star Topology
+  - Communication through a centralised hub. The message is passed from one system to another through the hub, which examines the MAC address, and transmits the message to the intended recepient.
+  - Advantages:
+    - More Secure
+    - No Collision occurs.
+  - Disadvantages:
+    - If centralised hub fails, then the whole system fails.
+
+
+Tree topology (Hierarchical topology):
+  - Network preserves the hierarchy of the company/organization.
+
+Mesh Topology:
+  - Every system is connected to every other system in the network.
+  - Advantages:
+    - No delay. Sender can directly send the message to the recepient.
+  - Disadvantages:
+    - No. of transmission lines increases with the increase in the number of system.
+    - No. of lines = (n * (n-1))/2, where n: number of systems.
+
+Hybrid topology: Combination of two/more topologies.
+
+
+
+Data Flow:
+  - Types:
+    - Simplex:
+      - Only sender can send the data and the receiver can only receive the data.
+      - Example: remote control.
+    - Half Duplex:
+      - Systems alternate between transmitting and receiving data.
+      - At any point of time, only one system is either sending or receiving data.
+      - Example: Walkie-Talkie.
+    - Full Duplex:
+      - Systems can send and receive data simultaneously.
+      - All modern phones.
+  - Connections:
+    - Point-to-Point
+    - Multipoint
+
+
+WAN:
+  - Transmission Lines
+  - Switching elements:
+    - Device forwarding data packets.
+    - Decides to which outgoing line an incoming packet can be forwarded.
+  - Types:
+    - Switched WAN
+    - Point-to-Point WAN.
+   
+
+System Addresses:
+  - MAC Address: Physical Address
+  - IP Address: Logical Address.
+
+Router:
+  - Connecting two/more networks
+  - Used when the networks use same protocol (compatible).
+
+Gateway:
+  - Used when the networks are not of the same protocol (incompatible).
+
+Internet:
+  - Network of Networks
+  - Connection:
+    - Dedicated Connection:
+      - Permanent IP Address.
+    - Dial-up Connection:
+      - Temporary IP Address every time needed.
+    - RFC: Request For Comment (Internet Standard)
+    - Internet Service Provided (ISP):
+      - Local ISP
+      - Regional ISP
+      - National ISP
+      - Internation ISP
+
+Network Models:
+  - OSI Model
+  - TCP/IP Model.
+
