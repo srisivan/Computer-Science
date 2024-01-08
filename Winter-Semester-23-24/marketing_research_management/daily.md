@@ -1,5 +1,15 @@
 # Marketing Research and Management
 
+## 08 - 01 - 2024
+
+1. Production Concept
+2. Product Concept
+3. Marketing Concept
+4. Selling Concept
+5. Marketing Myopia
+
+The various concepts of Marketing Management.
+
 ## 05 - 01 - 2024
 
 * SSI: Small Scale Industries
