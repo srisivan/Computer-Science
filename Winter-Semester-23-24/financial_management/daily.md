@@ -1,5 +1,12 @@
 # Financial Management
 
+## 08 - 01 - 2024
+
+**Capital Budgeting**:
+1. Net Present Value - NPV
+2. Payback
+3. IRR
+
 ## 06 - 01 - 2024
 
 **Time value of Money**: 
