@@ -2,6 +2,98 @@
 
 ## Daily
 
+### 9 - 01 - 2024
+
+#### Chomsky's Hierarchy of Formal Languages
+
+1. Regular Language
+   - Grammar: Regular Grammar
+   - Production Rules:
+     - A -> B
+     - A: Exactly one variable.
+     - B: At most one variable, placed at the left-most or right-most positions, with other terminals.
+     - Ex: A -> aaB, A -> Ba
+   - Automata: Finite Automata
+   - Examples:
+     - L = {w $\epsilon\$ {a, b}* | w has substring aab}
+     - L = {w $\epsilon\$ {a, b}* | w is an even length string}
+   - No interdependence b/w the terminals.
+2. Context-Free Language
+   - Grammar: Context-Free Grammar
+   - Production Rules:
+     - A -> X
+     - A: exactly one variable (A $\epsilon\$ V)
+     - X: (V union T)*
+   - Automata: Push Down Automata (PDA)
+   - Example:  L = {w $\epsilon\$ {a, b}* | a^n b^n | n >= 0}
+   - Doesn't depend on the position of the terminals or variables. Free of context.
+3. Linear Languages
+   - Linear Grammar
+   - Rules:
+     - A -> X
+     - A $\epsilon\$ V
+     - X $\epsilon\$ V union T*
+   - Deterministic Push Down Automata
+4. Context Sensitive Languages
+   - CSL Grammar
+   - Rules:
+     - A -> X
+     - A $\epsilon\$ (V union T)+ (At least one symbol)
+     - X $\epsilon\$ (V union T)*
+     - |A| < |X| (Convergence grammar)
+   - Linear Bounded Automata
+   - Example:  L = {w $\epsilon\$ {a, b, c}* | a^n b^n c^n | n >= 0}
+   - Depends on the position of the terminals and the variables.
+5. Recursive Languages:
+   - Unrestricted Grammar
+   - Rules:
+     - A -> X
+     - A $\epsilon\$ (V union T)+
+     - X $\epsilon\$ (V union T)*
+     - |A| <= |X|
+   - Turing Machine
+6. Recursively Ennumerable Languages
+   - Unrestricted Grammar
+   - Turing Machine
+
+
+#### Regular Languages
+
+##### Regular Expressions
+
+Algebraic expression used to denote some specific pattern.
+
+**Basis of Regular Expressions**:
+1. If a language has a string 'a', then the regular expression for it is 'a'.
+   - E = 'a'; L(E) = {a}
+2. If E = ' $\epsilon\$ ', L(E) = { $\epsilon\$ } (Empty string)
+3. If E = ' $\phi\$ ', L(E) = { $\phi\$ } (Empty Language)
+
+
+**Induction**:
+
+1. Union (+):
+   - E1 = L1, E2 = L2; E1 + E2 = L1 union L2
+   - L(E1) + L(E2) = L1 union L2
+   - Example:
+     - E1 = a, E2 = b;
+     - L(E1) = {a}, L(E2) = {b};
+     - L(E1 + E2) = {a,b}
+2. Concatenation (.):
+   - Example:
+     - E1 = a, E2 = B;
+     - L(E1) = {a}, L(E2) = {b};
+     - L1 . L2 = {ab}
+3. Closure (*) (Kleen's Closure):
+   - Example:
+     - E = a; L(E) = {a}
+     - E* = a*;
+     - L(E*) = (L(E))* = {a, aa, aaa, ...}
+
+**Order of precedence**:
+
+Closure > Concatenation > Union
+
 ### 5 - 01 - 2024
 
 #### Module 1
