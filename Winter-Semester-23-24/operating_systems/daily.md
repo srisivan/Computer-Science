@@ -1,5 +1,34 @@
 # Principles of Operating Systems - CBS1006
 
+## 10 - January - 2024
+
+### Process 
+
+**Process**: Program in execution.
+Programs: Passive entities.
+Processes: Active entities.
+
+#### Process States
+
+1. Ready State: The processes are loaded into RAM, and are ready for execution.
+2. Running State: The processes are being run by the CPU.
+3. Waiting/Blocked State: These processes are blocked by the CPU because they requested I/O or Event interrupt which they are to recieve.
+
+1. Job Queue: Resides in the Hard Disk Drive (HDD)/ Solid State Drive (SSD) wherein the user's programs reside.
+2. Ready Queue: Resides in the RAM where the programs to be executed are organised.
+3. Device Queue: the programs which have to receive/ have yet to receive I/O actions/ waiting for completion of events reside here.
+4. Suspended Ready Queue: Programs which are suspended from the Ready Queue are placed in this queue.
+5. Suspended Waiting Queue: Programs which are suspended from the Suspended Waiting State are placed in this queue.
+
+**Evolution of Processing**:
+
+Batch Processing -> Multiprogramming (Multitasking) -> Multithreading.
+
+* Time slice/quantum.
+* Context-Switching Time
+* Suspend/Resume condition
+  - A process can suspend/resume itself or be suspended/resumed by other preocesses.
+
 ## 5 - January - 2024
 
 Software:
