@@ -200,3 +200,26 @@ Network Models:
   - OSI Model
   - TCP/IP Model.
 
+
+Protocols: Set of Rules that govern communication.
+  - Syntax: Structure of the message.
+  - Semantics: Meaning derived from the message.
+  - Timing: When and how fast we can transmit the data packet.
+
+Windowing: Flow-Control Mechanism.
+
+Standards: Provides guidelines for the manufactures, vendors. government agencies and service providers for manufacturing their products.
+  - de facto: By facts; by convention - no need to get formal approval from organizing bodies.
+  - de jure: Need to get formal approval.
+  - Reasons:
+    - Inter operability
+    - Interconnectivity
+    - International Communication
+  - Examples:
+    - ISO: International Organisation for Standardization.
+    - ITU-T: International Telecommunication Union - Telecommunication.
+    - IEEE: Institute of Electrical and Electronic Engineers.
+    - EIA: Environmental Impact Assessment
+    - ANSI: American National Standards Institute
+    - RFC: Request for Comment
+   
