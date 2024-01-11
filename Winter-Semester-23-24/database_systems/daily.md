@@ -2,6 +2,60 @@
 
 ## Daily
 
+### 11 - 1 - 24
+
+#### Database Users:
+1. Actors on the scene (Use and control content).
+2. Actors behind the scenes (Design, develop and implement DBMS software).
+
+**On the scene**:
+1. Database administrators
+2. Database designers
+3. End-Users
+   - Casual
+   - Parametric/Naive
+   - Sophisticated
+   - Standalone
+
+**Behind the Scenes**:
+1. DBMS system designers and implementers.
+2. Tool developers
+3. Operators and maintenance personnel.
+
+**Validating data**: Executing queries within established constraints.
+
+#### Database Approach Advantages:
+
+1. Controlling redundancies
+2. Sharing of data among multiple users
+3. Restricting unauthorized access of data
+4. Backup and recovery services
+5. Representing complex relationships among data
+6. Enforcing integrity constraints
+7. Multiple interfaces.
+
+#### Data Models:
+Collection of concepts to describe the structure of a database, the operations for manipulating these structures.
+
+Categories:
+  - Conceptual Data Model (External data model) - ER Model
+  - Physical data model (Low-level, external)
+  - Implementation data models (Representational) - Relational Model
+
+- Conceptual (High Abstraction) -> Implementation  -> Physical (Low Abstraction).
+- ER Model -> Relational Model -> Physical Model
+
+#### Database Schema
+Structure of Database - description of database: includes structure, datatypes, constraints of database;
+
+#### Data Instances:
+Data stored ina  database at a particular instance of time.
+
+#### Database State:
+1. Initial State: When data is initially  loaded into the system - inserting first record values and validating it.
+2. Valid State: State which satisfies the structure and constraints of the database.
+
+
 ### 9 - 1 - 24
 
 #### Unit 1 - Introduction
