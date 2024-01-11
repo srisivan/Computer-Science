@@ -1,5 +1,17 @@
 # Financial Management
 
+## 11 - 01 - 2024
+
+**Payback Period**: 
+Amount of time to get back the invested amount.
+
+1. Normal Payback Period: Widely used; Standard.
+2. Discounted Payback Period: Not used.\
+
+**Internal Rate of Return (IRR)**:
+The interest rate at which the Net Present Value (NPV) will be zero. Discounted cash inflows - Discounted cash outflows = 0.
+
+
 ## 08 - 01 - 2024
 
 **Capital Budgeting**:
