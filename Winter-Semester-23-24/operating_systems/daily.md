@@ -1,5 +1,24 @@
 # Principles of Operating Systems - CBS1006
 
+## 12 - January - 2024
+
+- OS: Resource Manager/Resident Monitor
+- Linux Kernel: OS COde
+- Object decks
+
+### Process Control Blocks (PCBs)
+  - Data Structure to define full context of a process.
+  - Structure:
+    - Process state
+    - Program Counter
+    - Register
+    - Memory Limit
+    - Accounting Info
+
+- PID: Process ID
+  - 4-Digit/6-Digit Numbers.
+  - 
+
 ## 10 - January - 2024
 
 ### Process 
