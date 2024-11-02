@@ -38,6 +38,8 @@ System should work in the temperature range 0-60 degrees centigrade.
 
 ## Block Diagram
 
+![Block Diagrams](Images/embedded_systems_1.png "Block Diagrams")
+
 1. I chose to use Raspberry Pi 3 model B as I already had it in my possession, and it served the purpose.
 2. For the GSM Module, I chose SIM800L and for GPS Module NEO-6M, because they are both compatible with Pi.
 3. For the LCD, I chose Silicon Technolabs 16x2 LCD display.
@@ -216,6 +218,8 @@ System should work in the temperature range 0-60 degrees centigrade.
 
 # Implementation
 
+![Implementation 1](Images/embedded_systems_2.png "Implementation showcasing the main components and relevant connections.")
+![Implementation 2](Images/embedded_systems_3.png "Implementation image 2")
 
 # Potential for Future Work
 
